@@ -1,32 +1,32 @@
 {
  "Daily News": {
   "items": 0,
-  "last_ok": "2026-12-05T11:55:12+00:00",
+  "last_ok": "2026-12-05T20:28:34+00:00",
   "method": "wp",
   "url": "https://dailynews.co.tz"
  },
  "HabariLeo": {
   "items": 2,
-  "last_ok": "2026-12-05T11:55:12+00:00",
+  "last_ok": "2026-12-05T20:28:34+00:00",
   "method": "wp",
   "url": "https://habarileo.co.tz"
  },
  "Mwananchi": {
   "items": 25,
-  "last_error": "2026-12-05T11:55:12+00:00: HTTPError: 404 Client Error: Not Found for url: https://www.mwananchi.co.tz/sitemap.xml",
+  "last_error": "2026-12-05T20:28:34+00:00: HTTPError: 404 Client Error: Not Found for url: https://www.mwananchi.co.tz/sitemap.xml",
   "last_ok": "2026-12-01T16:02:36+00:00",
   "method": "sitemap",
   "url": "https://www.mwananchi.co.tz/sitemap.xml"
  },
  "The Chanzo": {
   "items": 0,
-  "last_ok": "2026-12-05T11:55:12+00:00",
+  "last_ok": "2026-12-05T20:28:34+00:00",
   "method": "wp",
   "url": "https://thechanzo.com"
  },
  "The Citizen": {
   "items": 40,
-  "last_error": "2026-12-05T11:55:12+00:00: HTTPError: 404 Client Error: Not Found for url: https://www.thecitizen.co.tz/rss.xml",
+  "last_error": "2026-12-05T20:28:34+00:00: HTTPError: 404 Client Error: Not Found for url: https://www.thecitizen.co.tz/rss.xml",
   "last_ok": "2026-12-01T16:02:36+00:00",
   "method": "rss",
   "url": "https://www.thecitizen.co.tz/rss.xml"
