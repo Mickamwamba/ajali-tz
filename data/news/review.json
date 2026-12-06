@@ -1,4 +1,36 @@
 {
+ "012110140bfe": {
+  "at": "2026-12-06T17:52:51+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "7744a4f9394339dd#0"
+  ],
+  "note": "police statement dated 8 Sept"
+ },
+ "02feeda5b52d": {
+  "at": "2026-12-06T17:52:52+00:00",
+  "decision": "approved",
+  "edits": {
+   "district": "Uvinza",
+   "injuries": 1,
+   "region": "Kigoma"
+  },
+  "member_keys": [
+   "d950809194884f23#0"
+  ]
+ },
+ "12898162d9a5": {
+  "at": "2026-12-06T17:52:51+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "11279e3af0b91992#1",
+   "9e1a93881f83e7e9#0",
+   "9f8b8bf513f433db#1",
+   "bbb6d041cc2254b2#1",
+   "f8b9b7e344d9513a#0"
+  ],
+  "note": "overnight 8-9 Oct, 5 consistent sources"
+ },
  "4b5fdaff40ca": {
   "at": "2026-11-21T18:05:10+00:00",
   "decision": "approved",
@@ -7,6 +39,38 @@
   ],
   "migrated_from": "3fa511db6e32",
   "note": "date approximate"
+ },
+ "4c02508d461b": {
+  "at": "2026-12-06T17:52:52+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "907653071f20987e#0"
+  ],
+  "note": "family statement, Manyoni, 1 dead"
+ },
+ "5fde7b0f4345": {
+  "at": "2026-12-06T17:52:51+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "7a6954eaff49ded0#0"
+  ],
+  "note": "dawn crash on publication day"
+ },
+ "60564af90074": {
+  "at": "2026-12-06T17:52:52+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "8ac19b57b702147f#0"
+  ],
+  "note": "article and police confirm 1 dead 2 injured"
+ },
+ "62fe60e3a09b": {
+  "at": "2026-12-06T17:52:52+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "8daa7c0a8863934b#0"
+  ],
+  "note": "crash confirmed, casualty counts not reported"
  },
  "74925613126d": {
   "at": "2026-11-21T18:05:10+00:00",
@@ -46,6 +110,14 @@
    "ed175f213a7cc63e#3"
   ],
   "note": "article states 2 dead 7 injured, Korogwe"
+ },
+ "85b5fca2ac00": {
+  "at": "2026-12-06T17:52:52+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "25bf9de46d3a5346#0"
+  ],
+  "note": "clear article"
  },
  "88c50e6efc3c": {
   "at": "2026-11-26T17:26:22+00:00",
@@ -97,6 +169,14 @@
    "f8b9b7e344d9513a#1"
   ]
  },
+ "eaf7b41b894d": {
+  "at": "2026-12-06T17:52:52+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "1217e0774e1c7de3#0"
+  ],
+  "note": "minor crash, 1 injured"
+ },
  "ec63988911a4": {
   "at": "2026-11-26T17:24:23+00:00",
   "decision": "approved",
@@ -104,6 +184,18 @@
    "ed175f213a7cc63e#2"
   ],
   "note": "approved as is, location not reported"
+ },
+ "edc76edb0e68": {
+  "at": "2026-12-06T17:52:52+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "2080cf83cd83b61e#0",
+   "28e1495cf57b2e44#0",
+   "6dede35c52f0ba63#0",
+   "791b8c9770d939c8#0",
+   "888b97b5971fd630#0"
+  ],
+  "note": "evening of 31 Dec, 5 consistent sources"
  },
  "f2ef65193a30": {
   "at": "2026-11-21T18:05:10+00:00",
