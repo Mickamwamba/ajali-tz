@@ -59,7 +59,7 @@ const info = FileAttachment("data/build_info.json").json();
 
 An automated process runs every three hours:
 
-1. **Collect** new articles from The Citizen, Mwananchi, Daily News, HabariLeo and The Chanzo, keeping those whose headline mentions a road word in English or Swahili.
+1. **Collect** new articles from Daily News, HabariLeo, The Chanzo and Global Publishers, keeping those whose headline mentions a road word in English or Swahili. The Citizen and Mwananchi were collected until 2 December 2026, when their publisher began allowing only search engines to read their sites; we respect that and have asked for permission.
 2. **Screen**: an AI model (Claude) reads the headline and summary and decides whether the article reports a specific road crash in Tanzania. Boat and train accidents, crashes abroad, and yearly totals are set aside.
 3. **Extract**: the AI reads the full article and fills in date, region, district, place, vehicles, deaths, injuries, victim types and reported cause. It records only what the article states, never guesses numbers, and never records names.
 4. **Place** each crash in a district, using official district boundaries and OpenStreetMap. Map points are district centres, never exact crash locations.
@@ -100,4 +100,4 @@ Free to use. Please cite the original sources named in each file.
 - National Bureau of Statistics, *2022 Population and Housing Census, Initial Results*.
 - World Bank, population (SP.POP.TOTL), used only to scale WHO rates between years.
 - Administrative boundaries: NBS / UN OCHA, 2018, via the [Humanitarian Data Exchange](https://data.humdata.org/dataset/cod-ab-tza).
-- News: [The Citizen](https://www.thecitizen.co.tz), [Mwananchi](https://www.mwananchi.co.tz), [Daily News](https://dailynews.co.tz), [HabariLeo](https://habarileo.co.tz), [The Chanzo](https://thechanzo.com).
+- News: [Daily News](https://dailynews.co.tz), [HabariLeo](https://habarileo.co.tz), [The Chanzo](https://thechanzo.com), [Global Publishers](https://globalpublishers.co.tz); [The Citizen](https://www.thecitizen.co.tz) and [Mwananchi](https://www.mwananchi.co.tz) until 2 December 2026.
