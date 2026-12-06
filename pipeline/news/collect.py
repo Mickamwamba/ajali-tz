@@ -35,13 +35,19 @@ TIMEOUT = 30
 PAUSE = 1.0  # seconds between requests to the same site
 
 SOURCES = [
-    {"outlet": "The Citizen", "lang": "en", "kind": "rss", "url": "https://www.thecitizen.co.tz/rss.xml"},
-    # Mwananchi's RSS feed (/rss.xml) started returning 404 on 2026-11-22; its news sitemap lists the
-    # latest ~25 articles with title, date and an image caption.
-    {"outlet": "Mwananchi", "lang": "sw", "kind": "sitemap", "url": "https://www.mwananchi.co.tz/sitemap.xml"},
+    # Nation Media Group sites. On 2026-12-02 both moved their feeds under /tanzania/ and /mw/ and changed
+    # robots.txt to allow only Google and Bing crawlers ("User-agent: * / Disallow: /"). Paused until the
+    # publisher gives permission; records collected before then are kept. To resume, remove "paused".
+    {"outlet": "The Citizen", "lang": "en", "kind": "rss", "url": "https://www.thecitizen.co.tz/tanzania/rss.xml",
+     "paused": "robots.txt disallows non-search crawlers since 2026-12-02; permission requested"},
+    {"outlet": "Mwananchi", "lang": "sw", "kind": "rss", "url": "https://www.mwananchi.co.tz/mw/rss.xml",
+     "paused": "robots.txt disallows non-search crawlers since 2026-12-02; permission requested"},
     {"outlet": "Daily News", "lang": "en", "kind": "wp", "url": "https://dailynews.co.tz", "terms": ["accident", "crash", "collision"]},
     {"outlet": "HabariLeo", "lang": "sw", "kind": "wp", "url": "https://habarileo.co.tz", "terms": ["ajali"]},
     {"outlet": "The Chanzo", "lang": "en", "kind": "wp", "url": "https://thechanzo.com", "terms": ["accident", "crash", "collision"]},
+    # Added 2026-12-06 while The Citizen and Mwananchi are paused: Swahili, robots.txt allows us,
+    # WordPress search works, and it reports crashes the other outlets cover.
+    {"outlet": "Global Publishers", "lang": "sw", "kind": "wp", "url": "https://globalpublishers.co.tz", "terms": ["ajali"]},
 ]
 
 # Road-related words. Loose on purpose: the AI filter (step 2b) makes the real decision.
@@ -160,6 +166,9 @@ def check_health() -> int:
     """Fail (so GitHub emails the owner) when any source has not worked for STALE_HOURS."""
     health, now, stale = load_health(), datetime.now(timezone.utc), []
     for src in SOURCES:
+        if src.get("paused"):
+            print(f"{src['outlet']:12} paused ({src['paused']})")
+            continue
         h = health.get(src["outlet"], {})
         last_ok = datetime.fromisoformat(h["last_ok"]) if h.get("last_ok") else None
         hours = (now - last_ok).total_seconds() / 3600 if last_ok else None
@@ -189,6 +198,9 @@ def main() -> int:
     new_rows, failures, fetched_total = [], 0, 0
     print(f"{'source':12} {'fetched':>7} {'matched':>7} {'new':>5}")
     for src in SOURCES:
+        if src.get("paused"):
+            print(f"{src['outlet']:12} paused: {src['paused']}")
+            continue
         try:
             items = {"rss": lambda: from_rss(src), "sitemap": lambda: from_sitemap(src),
                      "wp": lambda: from_wordpress(src, since)}[src["kind"]]()
@@ -227,7 +239,8 @@ def main() -> int:
         print(f"{failures} source(s) failed")
     # Zero articles from every source usually means sites changed or blocked us (scope: alert on this).
     # Exiting with an error makes the scheduled GitHub job fail, and GitHub emails the repository owner.
-    if failures == len(SOURCES) or fetched_total == 0:
+    active = [s for s in SOURCES if not s.get("paused")]
+    if failures == len(active) or fetched_total == 0:
         print("ALERT: no articles fetched from any source")
         return 1
     return 0

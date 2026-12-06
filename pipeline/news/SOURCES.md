@@ -5,11 +5,12 @@ robots.txt allows every feed and API path listed as usable.
 
 | Outlet | Language | Method | What it gives | Window | Use |
 | --- | --- | --- | --- | --- | --- |
-| The Citizen | English | RSS `https://www.thecitizen.co.tz/rss.xml` | Latest 40 articles, all sections | ~28 hours | ✅ Collect every 3 hours |
-| Mwananchi | Swahili | News sitemap `https://www.mwananchi.co.tz/sitemap.xml` (its RSS feed returned 404 from 2026-11-22) | Latest 25 articles with title, date, image caption | ~10 hours | ✅ Collect every 3 hours |
+| The Citizen | English | RSS, now `https://www.thecitizen.co.tz/tanzania/rss.xml` | Latest 40 articles | ~50 hours | ⏸ **Paused 2026-12-06**: robots.txt allows only Google/Bing since 2026-12-02. Permission requested. Records collected before then are kept |
+| Mwananchi | Swahili | RSS, now `https://www.mwananchi.co.tz/mw/rss.xml` | Latest 25 articles | ~7 hours | ⏸ **Paused 2026-12-06**: robots.txt allows only Google/Bing since 2026-12-02. Permission requested. Records collected before then are kept |
 | Daily News | English | WordPress search API `https://dailynews.co.tz/wp-json/wp/v2/posts?search=…` | Every matching article, paged, with dates | Years | ✅ Daily search + backfill |
 | HabariLeo | Swahili | WordPress search API `https://habarileo.co.tz/wp-json/wp/v2/posts?search=…` | Every matching article | Years | ✅ Daily search + backfill |
 | The Chanzo | English | WordPress search API `https://thechanzo.com/wp-json/wp/v2/posts?search=…` | Every matching article | Years | ✅ Daily search + backfill |
+| Global Publishers | Swahili | WordPress search API `https://globalpublishers.co.tz/wp-json/wp/v2/posts?search=ajali` | Every matching article | Years | ✅ Added 2026-12-06 |
 | The Guardian (IPP) | English | — | All feed paths return 403 Forbidden | — | ❌ Blocks automated access; not collected. Its stories may still appear via GDELT |
 | Millard Ayo | Swahili | WordPress feed `https://millardayo.com/feed/` | Site showed "We will be back soon!" (maintenance) | — | ⏸ Recheck later; probably WordPress, so the search API may work |
 | GDELT DOC API | many | `api.gdeltproject.org/api/v2/doc/doc` | Global news index, filter by Tanzanian sources | Back to 2017 | ⏸ Returned 429 (rate limit, 1 request / 5 s) on every try; retry later |
@@ -36,3 +37,26 @@ Search matches broadly (e.g. "accident" finds hospital emergency plans), which t
 
 Every collection run records when each source last worked in `data/news/source_health.json`. The GitHub job's
 last step fails, and GitHub emails the repository owner, if any source has not worked for 24 hours.
+
+## Nation Media Group change (2026-12-02)
+
+The Citizen and Mwananchi moved their feeds under `/tanzania/` and `/mw/` and set robots.txt to:
+
+```
+User-agent: Googlebot / Googlebot-News / Bingbot ...   Allow: /tanzania/  (or /mw/)
+User-agent: *                                           Disallow: /
+```
+
+Both are paused in `collect.py` (not removed) and the health check reports them as paused. A permission
+request is drafted in `docs/outreach/nation-media-permission-request.md`. To resume after a yes, remove the
+`paused` field from each source.
+
+## Replacement outlets checked (2026-12-06)
+
+| Outlet | robots.txt | Collection method | Verdict |
+| --- | --- | --- | --- |
+| Global Publishers | allows | WordPress search ("ajali": 4,898 articles) | ✅ Added; 2 Tanzanian crashes in the week checked |
+| Jamhuri | allows | WordPress search, RSS | Not added: weekly investigative paper, few crash reports |
+| ITV Tanzania | allows | RSS (10 items over 5 weeks) | Not added: too sparse |
+| Millard Ayo, MwanaHALISI, EATV, Swahili Times, Azam TV | allow | No feed or search API found | Not added |
+| Zanzibar Leo, Muungwana | – | Site unreachable (certificate error) | Recheck later |
