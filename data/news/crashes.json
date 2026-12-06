@@ -1,5 +1,76 @@
 [
  {
+  "crash_id": "28405801795b",
+  "crash_date": "2026-12-06",
+  "region": "Kilimanjaro",
+  "district": "Mwanga",
+  "district_pcode": "TZ0302",
+  "lat": -3.6834,
+  "lon": 37.6048,
+  "location_level": "district",
+  "place": "Malage, Kisangara",
+  "vehicles": [
+   "minibus",
+   "lorry"
+  ],
+  "deaths": 8,
+  "injuries": 2,
+  "victim_types": [
+   "driver",
+   "passenger"
+  ],
+  "cause": "fatigue",
+  "cause_text": "Driver fatigue; Alphard driver attempted to overtake a vehicle before colliding with a lorry",
+  "confidence": 0.9,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/06/simanzi-wanakwaya-8-wa-agape-gospel-band-wafariki-ajalini-kilimanjaro/",
+    "outlet": "Global Publishers",
+    "title": "Simanzi! Wanakwaya 8 wa Agape Gospel Band Wafariki Ajalini Kilimanjaro",
+    "published_at": "2026-12-06T17:23:36+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "d560b316a077ee04#0"
+  ]
+ },
+ {
+  "crash_id": "5cedee767a8e",
+  "crash_date": "2026-12-04",
+  "region": "Tabora",
+  "district": "Igunga",
+  "district_pcode": "TZ1402",
+  "lat": -4.3794,
+  "lon": 33.7143,
+  "location_level": "district",
+  "place": "Nyandekwa village, Igunga–Nzega road",
+  "vehicles": [
+   "bus",
+   "lorry"
+  ],
+  "deaths": 3,
+  "injuries": 11,
+  "victim_types": [],
+  "cause": "other",
+  "cause_text": "Bus driver negligence while trying to avoid a pothole; head-on collision",
+  "confidence": 0.8,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/04/watu-3-wafariki-11-wajeruhiwa-ajali-ya-basi-la-ozaiko-na-lori-tabora/",
+    "outlet": "Global Publishers",
+    "title": "Watu 3 Wafariki, 11 Wajeruhiwa Ajali ya Basi la Ozaiko na Lori Tabora",
+    "published_at": "2026-12-04T07:47:22+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "d0721c306e75bf7a#0"
+  ]
+ },
+ {
   "crash_id": "4b308b96d3f6",
   "crash_date": "2026-11-20",
   "region": "Pwani",
@@ -104,7 +175,83 @@
   ]
  },
  {
-  "crash_id": "88a2c548749f",
+  "crash_id": "433972e09e07",
+  "crash_date": "2026-11-01",
+  "region": "Singida",
+  "district": "Singida",
+  "district_pcode": "TZ1302",
+  "lat": -4.7233,
+  "lon": 34.9736,
+  "location_level": "district",
+  "place": "Veta, Kata ya Utemini",
+  "vehicles": [
+   "car",
+   "motorcycle"
+  ],
+  "deaths": 2,
+  "injuries": 1,
+  "victim_types": [
+   "motorcyclist",
+   "passenger"
+  ],
+  "cause": "careless_overtaking",
+  "cause_text": "Harrier driver overtook a vehicle ahead without ensuring safety, police preliminary finding",
+  "confidence": 0.9,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/11/03/watu-wawili-wafariki-dunia-katika-ajali-ya-harrier-na-pikipiki-singida/",
+    "outlet": "Global Publishers",
+    "title": "Watu Wawili Wafariki Dunia Katika Ajali ya Harrier na Pikipiki Singida",
+    "published_at": "2026-11-03T03:05:34+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "f96e2458e5249082#0"
+  ]
+ },
+ {
+  "crash_id": "5fde7b0f4345",
+  "crash_date": "2026-10-16",
+  "region": "Tanga",
+  "district": "Korogwe",
+  "district_pcode": "TZ0402",
+  "lat": -4.9311,
+  "lon": 38.1516,
+  "location_level": "district",
+  "place": "Goha, Mombo, Same–Korogwe road",
+  "vehicles": [
+   "lorry",
+   "motorcycle"
+  ],
+  "deaths": 3,
+  "injuries": null,
+  "victim_types": [
+   "motorcyclist",
+   "passenger"
+  ],
+  "cause": "careless_overtaking",
+  "cause_text": "Motorcycle driver overtook a vehicle in a no-overtaking zone",
+  "confidence": 0.85,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/10/16/watatu-wafariki-baada-ya-pikipiki-kugongana-na-lori-korogwe/",
+    "outlet": "Global Publishers",
+    "title": "Watatu Wafariki Baada ya Pikipiki Kugongana na Lori Korogwe",
+    "published_at": "2026-10-16T15:08:21+00:00"
+   }
+  ],
+  "flags": [
+   "no exact date"
+  ],
+  "member_keys": [
+   "7a6954eaff49ded0#0"
+  ]
+ },
+ {
+  "crash_id": "e1d7deb677b1",
   "crash_date": "2026-10-10",
   "region": "Tanga",
   "district": "Muheza",
@@ -112,9 +259,11 @@
   "lat": -5.1792,
   "lon": 38.7723,
   "location_level": "district",
-  "place": "Muheza–Kibanda, Muheza District",
+  "place": "Muheza–Kibanda",
   "vehicles": [
-   "lorry"
+   "lorry",
+   "other",
+   "other"
   ],
   "deaths": 1,
   "injuries": null,
@@ -122,10 +271,16 @@
    "driver"
   ],
   "cause": "other",
-  "cause_text": "Driver failed to control the lorry, which overturned (preliminary)",
-  "confidence": 0.85,
-  "n_sources": 1,
+  "cause_text": "Driver failed to control the truck, which left the road and overturned",
+  "confidence": 0.9,
+  "n_sources": 2,
   "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/10/11/dereva-afariki-dunia-baada-ya-gari-la-mizigo-kupinduka-muheza/",
+    "outlet": "Global Publishers",
+    "title": "Dereva Afariki Dunia Baada ya Gari la Mizigo Kupinduka Muheza",
+    "published_at": "2026-10-11T11:59:48+00:00"
+   },
    {
     "url": "https://habarileo.co.tz/lori-lapinduka-muheza-dereva-afa/",
     "outlet": "HabariLeo",
@@ -135,17 +290,18 @@
   ],
   "flags": [],
   "member_keys": [
-   "0854488b6013fe11#0"
+   "0854488b6013fe11#0",
+   "259b9aaa363f0d3b#0"
   ]
  },
  {
-  "crash_id": "dd2c60a7350e",
+  "crash_id": "cf440a4d794c",
   "crash_date": "2026-10-08",
   "region": "Morogoro",
-  "district": "Kilosa",
-  "district_pcode": "TZ0501",
-  "lat": -6.9574,
-  "lon": 36.9203,
+  "district": "Mvomero",
+  "district_pcode": "TZ0506",
+  "lat": -6.5989,
+  "lon": 37.6109,
   "location_level": "district",
   "place": "Miti Bora, Magole Village, Morogoro–Dodoma Highway",
   "vehicles": [
@@ -162,13 +318,31 @@
   "cause": "not_reported",
   "cause_text": null,
   "confidence": 0.85,
-  "n_sources": 3,
+  "n_sources": 7,
   "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/10/09/morogoro-yatikiswa-na-ajali-mbili-usiku-mmoja-zaidi-ya-30-wadaiwa-kufa-polisi-wafunguka-video/",
+    "outlet": "Global Publishers",
+    "title": "Morogoro Yatikiswa na Ajali Mbili Usiku Mmoja, Zaidi ya 30 Wadaiwa Kufa, Polisi Wafunguka – Video",
+    "published_at": "2026-10-09T05:32:52+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/10/09/watu-32-wafariki-37-wajeruhiwa-moro-hospitali-ya-rufaa-morogoro-yathibitisha-video/",
+    "outlet": "Global Publishers",
+    "title": "Watu 32 Wafariki, 37 Wajeruhiwa Moro, Hospitali ya Rufaa Morogoro Yathibitisha – Video",
+    "published_at": "2026-10-09T10:27:02+00:00"
+   },
    {
     "url": "https://dailynews.co.tz/samia-mourns-32-road-accident-victims-in-morogoro/",
     "outlet": "Daily News",
     "title": "Samia mourns 32 road accident victims in Morogoro",
     "published_at": "2026-10-09T15:06:21+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/10/10/ajali-ya-morogoro-serikali-yawaita-ndugu-wa-abiria-kutambua-miili-video/",
+    "outlet": "Global Publishers",
+    "title": "Ajali ya Morogoro: Serikali Yawaita Ndugu wa Abiria Kutambua Miili -Video",
+    "published_at": "2026-10-10T05:14:00+00:00"
    },
    {
     "url": "https://thechanzo.com/2026/10/10/mourning-in-morogoro-32-killed-in-two-crashes-as-families-wait-to-bury-the-dead/",
@@ -181,19 +355,30 @@
     "outlet": "Daily News",
     "title": "IGP mourns officers, warns reckless drivers",
     "published_at": "2026-10-12T06:16:16+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/10/12/igp-wambura-awajulia-hali-askari-waliojeruhiwa-ajali-ya-morogoro/",
+    "outlet": "Global Publishers",
+    "title": "IGP Wambura Awajulia Hali Askari Waliojeruhiwa Ajali ya Morogoro",
+    "published_at": "2026-10-12T15:45:54+00:00"
    }
   ],
   "flags": [
-   "sources give different death tolls: [3, 4]"
+   "sources give different death tolls: [3, 4]",
+   "sources give different dates"
   ],
   "member_keys": [
    "11279e3af0b91992#0",
+   "9e1a93881f83e7e9#1",
+   "9f8b8bf513f433db#0",
    "bbb6d041cc2254b2#0",
-   "f3b5308fe5ab3b25#0"
+   "ed01743d0745b566#0",
+   "f3b5308fe5ab3b25#0",
+   "f8b9b7e344d9513a#1"
   ]
  },
  {
-  "crash_id": "e8dc9993d6f9",
+  "crash_id": "12898162d9a5",
   "crash_date": "2026-10-08",
   "region": "Morogoro",
   "district": "Morogoro",
@@ -208,17 +393,38 @@
   ],
   "deaths": 28,
   "injuries": 30,
-  "victim_types": [],
+  "victim_types": [
+   "driver",
+   "passenger"
+  ],
   "cause": "careless_overtaking",
   "cause_text": "Timber truck driver reportedly overtook other vehicles without adequate care",
   "confidence": 0.8,
-  "n_sources": 2,
+  "n_sources": 5,
   "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/10/09/morogoro-yatikiswa-na-ajali-mbili-usiku-mmoja-zaidi-ya-30-wadaiwa-kufa-polisi-wafunguka-video/",
+    "outlet": "Global Publishers",
+    "title": "Morogoro Yatikiswa na Ajali Mbili Usiku Mmoja, Zaidi ya 30 Wadaiwa Kufa, Polisi Wafunguka – Video",
+    "published_at": "2026-10-09T05:32:52+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/10/09/watu-32-wafariki-37-wajeruhiwa-moro-hospitali-ya-rufaa-morogoro-yathibitisha-video/",
+    "outlet": "Global Publishers",
+    "title": "Watu 32 Wafariki, 37 Wajeruhiwa Moro, Hospitali ya Rufaa Morogoro Yathibitisha – Video",
+    "published_at": "2026-10-09T10:27:02+00:00"
+   },
    {
     "url": "https://dailynews.co.tz/samia-mourns-32-road-accident-victims-in-morogoro/",
     "outlet": "Daily News",
     "title": "Samia mourns 32 road accident victims in Morogoro",
     "published_at": "2026-10-09T15:06:21+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/10/10/ajali-ya-morogoro-serikali-yawaita-ndugu-wa-abiria-kutambua-miili-video/",
+    "outlet": "Global Publishers",
+    "title": "Ajali ya Morogoro: Serikali Yawaita Ndugu wa Abiria Kutambua Miili -Video",
+    "published_at": "2026-10-10T05:14:00+00:00"
    },
    {
     "url": "https://thechanzo.com/2026/10/10/mourning-in-morogoro-32-killed-in-two-crashes-as-families-wait-to-bury-the-dead/",
@@ -227,14 +433,19 @@
     "published_at": "2026-10-10T07:43:19+00:00"
    }
   ],
-  "flags": [],
+  "flags": [
+   "sources give different dates"
+  ],
   "member_keys": [
    "11279e3af0b91992#1",
-   "bbb6d041cc2254b2#1"
+   "9e1a93881f83e7e9#0",
+   "9f8b8bf513f433db#1",
+   "bbb6d041cc2254b2#1",
+   "f8b9b7e344d9513a#0"
   ]
  },
  {
-  "crash_id": "74925613126d",
+  "crash_id": "5c0f98a6c5d3",
   "crash_date": "2026-09-21",
   "region": "Singida",
   "district": "Iramba",
@@ -242,10 +453,10 @@
   "lat": -4.3865,
   "lon": 34.298,
   "location_level": "district",
-  "place": "Sekenke escarpment, Singida-Nzega highway, Misigiri Village, Ulemo Ward",
+  "place": "Milima Sekenke, Singida–Nzega road, Misigiri village, Ulemo ward",
   "vehicles": [
-   "car",
-   "fuel_tanker"
+   "lorry",
+   "car"
   ],
   "deaths": 12,
   "injuries": 2,
@@ -257,8 +468,14 @@
   "cause": "brake_failure",
   "cause_text": "Tanker brake failure while descending escarpment, per district commissioner",
   "confidence": 0.9,
-  "n_sources": 3,
+  "n_sources": 5,
   "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/09/21/watu-12-wafariki-ajali-ya-lori-na-gari-la-jeshi-la-polisi-singida/",
+    "outlet": "Global Publishers",
+    "title": "Watu 12 Wafariki Ajali ya Lori na Gari la Jeshi la Polisi Singida",
+    "published_at": "2026-09-21T12:52:52+00:00"
+   },
    {
     "url": "https://thechanzo.com/2026/09/21/twelve-killed-in-singida-crash-as-fatal-collisions-renew-calls-for-safer-roads/",
     "outlet": "The Chanzo",
@@ -272,6 +489,12 @@
     "published_at": "2026-09-22T05:37:09+00:00"
    },
    {
+    "url": "https://globalpublishers.co.tz/2026/09/22/miili-ya-askari-watano-waliofariki-katika-ajali-yaagwa-singida-picha-video/",
+    "outlet": "Global Publishers",
+    "title": "Miili ya Askari Watano Waliofariki Katika Ajali Yaagwa Singida (Picha +Video)",
+    "published_at": "2026-09-22T11:50:32+00:00"
+   },
+   {
     "url": "https://habarileo.co.tz/miili-ya-askari-watano-yaagawa-singida/",
     "outlet": "HabariLeo",
     "title": "Miili ya askari watano yaagawa Singida",
@@ -282,6 +505,8 @@
    "sources give different death tolls: [5, 12]"
   ],
   "member_keys": [
+   "4371a406692c6b82#0",
+   "5233ac5790fbdf09#0",
    "5e106701c8494c49#0",
    "7c75d017cc32cf95#0",
    "87cdf76ea088b2d4#0"
@@ -323,7 +548,46 @@
   ]
  },
  {
-  "crash_id": "f69c00e6f78c",
+  "crash_id": "012110140bfe",
+  "crash_date": "2026-09-09",
+  "region": "Dodoma",
+  "district": "Dodoma Urban",
+  "district_pcode": "TZ0105",
+  "lat": -6.1459,
+  "lon": 35.7789,
+  "location_level": "district",
+  "place": "Msembeta village, Singida road, Dodoma",
+  "vehicles": [
+   "bus",
+   "lorry"
+  ],
+  "deaths": 1,
+  "injuries": 3,
+  "victim_types": [
+   "driver",
+   "other"
+  ],
+  "cause": "other",
+  "cause_text": "Driver negligence; failed to control the bus",
+  "confidence": 0.8,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/09/09/dereva-wa-basi-la-satco-afariki-baada-ya-kugonga-lori-dodoma/",
+    "outlet": "Global Publishers",
+    "title": "Dereva wa Basi la SATCO Afariki Baada Ya Kugonga Lori Dodoma",
+    "published_at": "2026-09-09T05:55:24+00:00"
+   }
+  ],
+  "flags": [
+   "no exact date"
+  ],
+  "member_keys": [
+   "7744a4f9394339dd#0"
+  ]
+ },
+ {
+  "crash_id": "efcd5521e1ce",
   "crash_date": "2026-09-07",
   "region": "Dar es Salaam",
   "district": "Kinondoni",
@@ -331,7 +595,7 @@
   "lat": -6.7191,
   "lon": 39.1466,
   "location_level": "district",
-  "place": "Bunju Sokoni area",
+  "place": "Bunju Sokoni, Bagamoyo Road",
   "vehicles": [
    "bus",
    "car"
@@ -340,13 +604,20 @@
   "injuries": null,
   "victim_types": [
    "driver",
+   "other",
    "passenger"
   ],
-  "cause": "overspeeding",
-  "cause_text": "Bus driver allegedly overtook without adequate precautions, colliding with oncoming car",
-  "confidence": 0.8,
-  "n_sources": 1,
+  "cause": "careless_overtaking",
+  "cause_text": "Police attribute crash to bus driver's negligence while overtaking without precautions",
+  "confidence": 0.9,
+  "n_sources": 2,
   "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/09/08/watu-wane-wafariki-wengine-wanne-wajeruhiwa-ajali-ya-basi-la-abood-bunju-dar/",
+    "outlet": "Global Publishers",
+    "title": "Watu Wane Wafariki, Wengine Wanne Wajeruhiwa Ajali Ya Basi la Abood Bunju, Dar",
+    "published_at": "2026-09-08T06:37:05+00:00"
+   },
    {
     "url": "https://dailynews.co.tz/four-perish-in-road-carnage-at-bunju-sokoni-area-dar-es-salaam/",
     "outlet": "Daily News",
@@ -356,7 +627,43 @@
   ],
   "flags": [],
   "member_keys": [
+   "293ec5717cc2bd33#0",
    "b693f3bd7440b8fd#0"
+  ]
+ },
+ {
+  "crash_id": "68d0b7470008",
+  "crash_date": "2026-08-25",
+  "region": "Pwani",
+  "district": "Kibaha",
+  "district_pcode": "TZ0602",
+  "lat": -6.8057,
+  "lon": 38.5206,
+  "location_level": "district",
+  "place": "Maili Moja, Dar es Salaam–Morogoro highway, at a pedestrian crossing",
+  "vehicles": [
+   "car"
+  ],
+  "deaths": 2,
+  "injuries": null,
+  "victim_types": [
+   "pedestrian"
+  ],
+  "cause": "careless_overtaking",
+  "cause_text": "Car allegedly passed stopped vehicles at a zebra crossing and hit pedestrians",
+  "confidence": 0.8,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/08/26/msiba-kibaha-polisi-wawili-wapoteza-maisha-kwa-kugongwa-na-gari-waagwa-tumbi/",
+    "outlet": "Global Publishers",
+    "title": "Msiba Kibaha: Polisi Wawili Wapoteza Maisha Kwa Kugongwa na Gari, Waagwa Tumbi",
+    "published_at": "2026-08-26T16:23:28+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "40b87a8b30e5a7d5#0"
   ]
  },
  {
@@ -523,6 +830,75 @@
   ]
  },
  {
+  "crash_id": "60564af90074",
+  "crash_date": "2026-07-24",
+  "region": "Morogoro",
+  "district": "Morogoro Urban",
+  "district_pcode": "TZ0505",
+  "lat": -6.7869,
+  "lon": 37.668,
+  "location_level": "district",
+  "place": "Mafiga, Morogoro-Iringa highway",
+  "vehicles": [
+   "lorry"
+  ],
+  "deaths": 1,
+  "injuries": 2,
+  "victim_types": [],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.7,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/07/24/video-ajali-moro-yaua-watu-wawili-lori-zagongana-moja-yawaka-moto/",
+    "outlet": "Global Publishers",
+    "title": "Video: Ajali Moro Yaua Watu Wawili, Lori Zagongana, Moja Yawaka Moto",
+    "published_at": "2026-07-24T10:34:51+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "8ac19b57b702147f#0"
+  ]
+ },
+ {
+  "crash_id": "c360573a1c86",
+  "crash_date": "2026-06-12",
+  "region": "Dodoma",
+  "district": "Chamwino",
+  "district_pcode": "TZ0104",
+  "lat": -6.2321,
+  "lon": 36.1443,
+  "location_level": "district",
+  "place": "Chenene, Dodoma region",
+  "vehicles": [
+   "car",
+   "lorry"
+  ],
+  "deaths": 1,
+  "injuries": null,
+  "victim_types": [
+   "driver"
+  ],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.9,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/06/16/mwili-goodluck-silayo-kuzikwa-babati-leo-baada-ya-kufariki-katika-ajali-dodoma/",
+    "outlet": "Global Publishers",
+    "title": "Mwili Goodluck Silayo Kuzikwa Babati leo Baada Ya Kufariki Katika Ajali Dodoma",
+    "published_at": "2026-06-16T04:03:04+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "f240707b50962a07#0"
+  ]
+ },
+ {
   "crash_id": "dfd1a6738b6d",
   "crash_date": "2026-06-02",
   "region": "Singida",
@@ -564,6 +940,41 @@
   "member_keys": [
    "08386541bf21adce#0",
    "87cdf76ea088b2d4#1"
+  ]
+ },
+ {
+  "crash_id": "10c7bf1e4e7d",
+  "crash_date": "2026-06-02",
+  "region": "Ruvuma",
+  "district": "Tunduru",
+  "district_pcode": "TZ1001",
+  "lat": -10.8949,
+  "lon": 37.3856,
+  "location_level": "district",
+  "place": "Huria village, Matemanga ward, Tunduru-Songea main road",
+  "vehicles": [
+   "fuel_tanker"
+  ],
+  "deaths": 1,
+  "injuries": null,
+  "victim_types": [
+   "driver"
+  ],
+  "cause": "overspeeding",
+  "cause_text": "Overspeeding into a sharp bend, per preliminary police findings",
+  "confidence": 0.9,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/06/04/ajali-ya-kutisha-tunduru-lori-la-mafuta-lateketea-dereva-afariki-video/",
+    "outlet": "Global Publishers",
+    "title": "Video: Ajali ya Kutisha Tunduru, Lori la Mafuta Lateketea, Dereva Afariki",
+    "published_at": "2026-06-04T07:19:39+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "35b1e26107c61bb6#0"
   ]
  },
  {
@@ -689,26 +1100,35 @@
   ],
   "deaths": 2,
   "injuries": 13,
-  "victim_types": [],
+  "victim_types": [
+   "passenger"
+  ],
   "cause": "not_reported",
   "cause_text": null,
   "confidence": 0.85,
-  "n_sources": 1,
+  "n_sources": 2,
   "sources": [
    {
     "url": "https://habarileo.co.tz/wawili-wafa-13-wajeruhiwa-ajali-ya-basi-iringa/",
     "outlet": "HabariLeo",
     "title": "Wawili wafa, 13 wajeruhiwa ajali ya basi Iringa",
     "published_at": "2026-05-11T09:18:36+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/05/11/watu-wawili-wafariki-12-wajeruhiwa-ajali-ya-basi-iringa-video/",
+    "outlet": "Global Publishers",
+    "title": "Watu Wawili Wafariki, 12 Wajeruhiwa Ajali ya Basi Iringa – Video",
+    "published_at": "2026-05-11T12:17:26+00:00"
    }
   ],
   "flags": [],
   "member_keys": [
+   "1a61c7b20bac60a7#0",
    "9426505c74f7688a#0"
   ]
  },
  {
-  "crash_id": "657add619b7b",
+  "crash_id": "bc24496000df",
   "crash_date": "2026-05-10",
   "region": "Kagera",
   "district": "Bukoba",
@@ -729,8 +1149,14 @@
   "cause": "other",
   "cause_text": "Lorry lost control while descending a steep hill, then overturned and caught fire",
   "confidence": 0.9,
-  "n_sources": 1,
+  "n_sources": 2,
   "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/05/11/dereva-afariki-gari-liteketea-kwa-moto-katoma-mkoani-kagera/",
+    "outlet": "Global Publishers",
+    "title": "Dereva Afariki, Gari Liteketea kwa Moto Katoma Mkoani Kagera",
+    "published_at": "2026-05-11T10:15:14+00:00"
+   },
    {
     "url": "https://dailynews.co.tz/kenyan-driver-dies-in-kagera-fuel-tanker-crash/",
     "outlet": "Daily News",
@@ -740,7 +1166,8 @@
   ],
   "flags": [],
   "member_keys": [
-   "1e920acb8c5876ef#0"
+   "1e920acb8c5876ef#0",
+   "d36f175d9a27567e#0"
   ]
  },
  {
@@ -778,6 +1205,42 @@
   "flags": [],
   "member_keys": [
    "87cdf76ea088b2d4#5"
+  ]
+ },
+ {
+  "crash_id": "0e05249704d7",
+  "crash_date": "2026-05-06",
+  "region": "Kilimanjaro",
+  "district": "Moshi",
+  "district_pcode": "TZ0304",
+  "lat": -3.3697,
+  "lon": 37.4804,
+  "location_level": "district",
+  "place": "Uchira Karamsingi, Himo-Moshi road",
+  "vehicles": [
+   "motorcycle",
+   "lorry"
+  ],
+  "deaths": 1,
+  "injuries": null,
+  "victim_types": [
+   "motorcyclist"
+  ],
+  "cause": "careless_overtaking",
+  "cause_text": "Motorcyclist attempted to overtake a vehicle and swerved right into an oncoming lorry",
+  "confidence": 0.75,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/05/07/polisi-yachunguza-tukio-la-dereva-aliye-mtelekeza-majeruhi-njiani/",
+    "outlet": "Global Publishers",
+    "title": "Video: Polisi Yachunguza Tukio La Dereva Aliye Mtelekeza Majeruhi Njiani",
+    "published_at": "2026-05-07T16:19:34+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "251bbdfde46e8bf3#0"
   ]
  },
  {
@@ -889,6 +1352,114 @@
   ]
  },
  {
+  "crash_id": "4c02508d461b",
+  "crash_date": "2026-04-14",
+  "region": "Singida",
+  "district": "Manyoni",
+  "district_pcode": "TZ1303",
+  "lat": -6.4044,
+  "lon": 34.5144,
+  "location_level": "district",
+  "place": "Manyoni",
+  "vehicles": [
+   "other"
+  ],
+  "deaths": 1,
+  "injuries": null,
+  "victim_types": [],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.6,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/04/14/dokta-cheni-aeleza-mazingira-ya-kifo-cha-mdogo-wake-aliyefariki-kwa-ajali-video/",
+    "outlet": "Global Publishers",
+    "title": "Dokta Cheni Aeleza Mazingira ya Kifo cha Mdogo Wake Aliyefariki Kwa Ajali – Video",
+    "published_at": "2026-04-14T10:32:29+00:00"
+   }
+  ],
+  "flags": [
+   "no exact date"
+  ],
+  "member_keys": [
+   "907653071f20987e#0"
+  ]
+ },
+ {
+  "crash_id": "7cad30d864fe",
+  "crash_date": "2026-04-09",
+  "region": "Morogoro",
+  "district": "Morogoro",
+  "district_pcode": "TZ0502",
+  "lat": -7.0515,
+  "lon": 38.0788,
+  "location_level": "district",
+  "place": "Moseka, Mkambarani ward, Morogoro–Dar es Salaam highway",
+  "vehicles": [
+   "car",
+   "lorry"
+  ],
+  "deaths": 2,
+  "injuries": 2,
+  "victim_types": [
+   "driver",
+   "other",
+   "passenger"
+  ],
+  "cause": "careless_overtaking",
+  "cause_text": "Driver of small car attempted to overtake without adequate caution, causing head-on collision with lorry",
+  "confidence": 0.9,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/04/10/watu-wawili-wafariki-wawili-wajeruhiwa-katika-ajali-morogoro-picha-video/",
+    "outlet": "Global Publishers",
+    "title": "Watu Wawili Wafariki, Wawili Wajeruhiwa Katika Ajali Morogoro (Picha +Video)",
+    "published_at": "2026-04-10T09:07:57+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "85b80c9c07461989#0"
+  ]
+ },
+ {
+  "crash_id": "85b5fca2ac00",
+  "crash_date": "2026-03-31",
+  "region": "Singida",
+  "district": "Ikungi",
+  "district_pcode": "TZ1305",
+  "lat": -5.1238,
+  "lon": 34.5027,
+  "location_level": "district",
+  "place": "Injiri area, Ikungi district, Singida",
+  "vehicles": [
+   "bus"
+  ],
+  "deaths": 6,
+  "injuries": 14,
+  "victim_types": [],
+  "cause": "poor_road",
+  "cause_text": "Bus tyre got stuck in a pothole",
+  "confidence": 0.8,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/03/31/watu-6-wafariki-14-wajeruhiwa-ajali-ya-basi-la-green-line-singida/",
+    "outlet": "Global Publishers",
+    "title": "Watu 6 Wafariki, 14 Wajeruhiwa Ajali ya Basi la Green Line Singida",
+    "published_at": "2026-03-31T14:38:16+00:00"
+   }
+  ],
+  "flags": [
+   "no exact date"
+  ],
+  "member_keys": [
+   "25bf9de46d3a5346#0"
+  ]
+ },
+ {
   "crash_id": "095e24d1d681",
   "crash_date": "2026-03-27",
   "region": "Mwanza",
@@ -962,6 +1533,116 @@
   ]
  },
  {
+  "crash_id": "797fba849165",
+  "crash_date": "2026-02-26",
+  "region": "Manyara",
+  "district": "Babati",
+  "district_pcode": "TZ2101",
+  "lat": -4.0232,
+  "lon": 35.9106,
+  "location_level": "district",
+  "place": "Kiongozi village, Maisaka ward",
+  "vehicles": [
+   "lorry",
+   "lorry"
+  ],
+  "deaths": 1,
+  "injuries": 2,
+  "victim_types": [],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.9,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/02/26/video-magari-yagongana-uso-kwa-uso-na-kuwaka-moto-mmoja-afariki/",
+    "outlet": "Global Publishers",
+    "title": "Video: Magari Yagongana Uso kwa Uso Na Kuwaka Moto, Mmoja Afariki",
+    "published_at": "2026-02-26T11:17:11+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "53619a1dcce7bdca#0"
+  ]
+ },
+ {
+  "crash_id": "1f7bffed5804",
+  "crash_date": "2026-02-25",
+  "region": "Morogoro",
+  "district": "Morogoro",
+  "district_pcode": "TZ0502",
+  "lat": -7.0515,
+  "lon": 38.0788,
+  "location_level": "district",
+  "place": "Maseyu, Gwata ward, Morogoro–Dar es Salaam highway",
+  "vehicles": [
+   "lorry",
+   "fuel_tanker"
+  ],
+  "deaths": 3,
+  "injuries": null,
+  "victim_types": [
+   "driver",
+   "passenger"
+  ],
+  "cause": "dangerous_driving",
+  "cause_text": "Timber lorry driver negligence; veered into the fuel truck's lane, causing head-on collision and fire",
+  "confidence": 0.85,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/02/25/video-lori-la-mafuta-na-mbao-zagongana-na-kuua-watu-watatu-moro/",
+    "outlet": "Global Publishers",
+    "title": "Video: Ajali Ya Lori La Mafuta Na Mbao Yaua Watu Watatu Morogoro",
+    "published_at": "2026-02-25T13:32:11+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "aa38582bfb3c9212#0"
+  ]
+ },
+ {
+  "crash_id": "62fe60e3a09b",
+  "crash_date": "2026-02-23",
+  "region": "Arusha",
+  "district": "Meru",
+  "district_pcode": "TZ0202",
+  "lat": -3.3232,
+  "lon": 36.9035,
+  "location_level": "district",
+  "place": "Kwa Idd, Arumeru, Arusha",
+  "vehicles": [
+   "bus",
+   "minibus"
+  ],
+  "deaths": null,
+  "injuries": null,
+  "victim_types": [
+   "driver",
+   "passenger"
+  ],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.8,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/02/23/ajali-kubwa-kwa-idd-arumeru-basi-la-dar-express-lagongwa-na-daladala-video/",
+    "outlet": "Global Publishers",
+    "title": "Video: Ajali Kubwa Kwa Idd, Arumeru: Basi la Dar Express Lagongwa na Daladala",
+    "published_at": "2026-02-23T10:22:19+00:00"
+   }
+  ],
+  "flags": [
+   "no exact date"
+  ],
+  "member_keys": [
+   "8daa7c0a8863934b#0"
+  ]
+ },
+ {
   "crash_id": "0ad161768374",
   "crash_date": "2026-02-17",
   "region": "Tabora",
@@ -1031,28 +1712,36 @@
   ]
  },
  {
-  "crash_id": "7a34d68421ac",
+  "crash_id": "4e15d8e569a9",
   "crash_date": "2026-02-07",
   "region": "Lindi",
-  "district": "Kilwa",
-  "district_pcode": "TZ0801",
-  "lat": -9.0888,
-  "lon": 38.9482,
+  "district": "Lindi Urban",
+  "district_pcode": "TZ0806",
+  "lat": -9.9606,
+  "lon": 39.5694,
   "location_level": "district",
-  "place": null,
+  "place": "Mtange, Lindi Municipality",
   "vehicles": [
-   "bus"
+   "bus",
+   "lorry"
   ],
   "deaths": 2,
-  "injuries": null,
+  "injuries": 12,
   "victim_types": [
+   "other",
    "passenger"
   ],
   "cause": "not_reported",
   "cause_text": null,
-  "confidence": 0.6,
-  "n_sources": 1,
+  "confidence": 0.9,
+  "n_sources": 2,
   "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/02/07/video-basi-la-maning-nice-lagonga-lori-lindi-laua-wawili/",
+    "outlet": "Global Publishers",
+    "title": "Video: Basi la Maning Nice Lagonga Lori Lindi, Laua Wawili",
+    "published_at": "2026-02-07T12:57:27+00:00"
+   },
    {
     "url": "https://thechanzo.com/2026/06/02/outcry-as-paediatrician-loses-leg-in-crash-that-injured-six-doctors/",
     "outlet": "The Chanzo",
@@ -1062,7 +1751,80 @@
   ],
   "flags": [],
   "member_keys": [
+   "791d30f88d7bd15e#0",
    "ed175f213a7cc63e#1"
+  ]
+ },
+ {
+  "crash_id": "4eab94656969",
+  "crash_date": "2026-01-27",
+  "region": "Shinyanga",
+  "district": "Shinyanga",
+  "district_pcode": "TZ1703",
+  "lat": -3.5976,
+  "lon": 33.0853,
+  "location_level": "district",
+  "place": "Tinde auction market (Mnada wa Tinde), Shinyanga",
+  "vehicles": [
+   "lorry",
+   "bus",
+   "cart"
+  ],
+  "deaths": 1,
+  "injuries": 12,
+  "victim_types": [
+   "driver",
+   "passenger"
+  ],
+  "cause": "overspeeding",
+  "cause_text": "Bus allegedly driven at high speed and driver failed to take precautions, per police",
+  "confidence": 0.9,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/01/27/mmoja-afariki-12-wajeruhiwa-ajali-ya-lori-na-basi-shinyanga-video/",
+    "outlet": "Global Publishers",
+    "title": "Mmoja Afariki, 12 Wajeruhiwa Ajali ya Lori na Basi Shinyanga – Video",
+    "published_at": "2026-01-27T10:41:10+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "f5cf2b513e9e31a8#0"
+  ]
+ },
+ {
+  "crash_id": "eaf7b41b894d",
+  "crash_date": "2026-01-20",
+  "region": "Dar es Salaam",
+  "district": "Kinondoni",
+  "district_pcode": "TZ0701",
+  "lat": -6.7191,
+  "lon": 39.1466,
+  "location_level": "district",
+  "place": "Morocco, Kinondoni, Dar es Salaam",
+  "vehicles": [
+   "car",
+   "car"
+  ],
+  "deaths": null,
+  "injuries": 1,
+  "victim_types": [],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.7,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/01/21/viongozi-chauma-wapata-ajali-ya-gari-subaru-lagonga-prado-magari-3-yaharibika-majeruhi-1-video/",
+    "outlet": "Global Publishers",
+    "title": "Viongozi Chauma Wapata Ajali Ya Gari – Subaru Lagonga Prado, Magari 3 Yaharibika, Majeruhi 1 – Video",
+    "published_at": "2026-01-21T19:19:04+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "1217e0774e1c7de3#0"
   ]
  },
  {
@@ -1105,7 +1867,42 @@
   ]
  },
  {
-  "crash_id": "390f6d802451",
+  "crash_id": "02feeda5b52d",
+  "crash_date": "2026-01-02",
+  "region": null,
+  "district": null,
+  "district_pcode": null,
+  "lat": null,
+  "lon": null,
+  "location_level": "none",
+  "place": "Maragalasi",
+  "vehicles": [
+   "car"
+  ],
+  "deaths": null,
+  "injuries": null,
+  "victim_types": [
+   "other"
+  ],
+  "cause": "other",
+  "cause_text": "Car hit a cow on the road",
+  "confidence": 0.8,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/01/03/shilole-apata-ajali-njiani-akitoka-kigoma-kurudi-dodoma/",
+    "outlet": "Global Publishers",
+    "title": "Shilole Apata Ajali Njiani Akitoka Kigoma Kurudi Dodoma",
+    "published_at": "2026-01-03T07:29:10+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "d950809194884f23#0"
+  ]
+ },
+ {
+  "crash_id": "edc76edb0e68",
   "crash_date": "2025-12-31",
   "region": "Morogoro",
   "district": "Morogoro",
@@ -1113,9 +1910,9 @@
   "lat": -7.0515,
   "lon": 38.0788,
   "location_level": "district",
-  "place": "Maseyu Village, Gwata Ward, Morogoro–Dar es Salaam highway",
+  "place": "Maseyu village, Gwata ward, Morogoro district",
   "vehicles": [
-   "minibus",
+   "lorry",
    "lorry"
   ],
   "deaths": 10,
@@ -1124,15 +1921,27 @@
    "passenger"
   ],
   "cause": "careless_overtaking",
-  "cause_text": "Truck driver allegedly overtook carelessly in heavy rain and poor visibility",
-  "confidence": 0.85,
-  "n_sources": 3,
+  "cause_text": "Driver lost direction, entered the left lane while overtaking in heavy rain",
+  "confidence": 0.9,
+  "n_sources": 5,
   "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/01/01/watu-10-wafariki-18-wajeruhiwa-kwa-ajali-mikese-morogoro/",
+    "outlet": "Global Publishers",
+    "title": "Watu 10 Wafariki, 18 Wajeruhiwa kwa Ajali mikese Morogoro",
+    "published_at": "2026-01-01T04:01:51+00:00"
+   },
    {
     "url": "https://dailynews.co.tz/10-killed-in-truck-minibus-crash/",
     "outlet": "Daily News",
     "title": "10 killed in truck-minibus crash",
     "published_at": "2026-01-02T05:51:19+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/01/03/polisi-waendelea-na-uchunguzi-ajali-ya-lori-morogoro-video/",
+    "outlet": "Global Publishers",
+    "title": "Polisi Waendelea na Uchunguzi Ajali ya Lori Morogoro – Video",
+    "published_at": "2026-01-03T03:30:47+00:00"
    },
    {
     "url": "https://dailynews.co.tz/president-mourns-victims-of-morogoro-road-crash/",
@@ -1147,11 +1956,15 @@
     "published_at": "2026-01-03T10:25:24+00:00"
    }
   ],
-  "flags": [],
+  "flags": [
+   "sources give different dates"
+  ],
   "member_keys": [
+   "2080cf83cd83b61e#0",
    "28e1495cf57b2e44#0",
    "6dede35c52f0ba63#0",
-   "791b8c9770d939c8#0"
+   "791b8c9770d939c8#0",
+   "888b97b5971fd630#0"
   ]
  },
  {

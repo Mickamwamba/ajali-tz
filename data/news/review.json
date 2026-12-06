@@ -80,15 +80,22 @@
   "migrated_from": "c24e3a31d228",
   "note": "toll updated from 21 to 23, 23 is the latest"
  },
- "dd2c60a7350e": {
-  "at": "2026-11-26T17:24:23+00:00",
+ "cf440a4d794c": {
+  "at": "2026-12-06T17:51:34+00:00",
   "decision": "approved",
+  "edits": {
+   "district": "Kilosa",
+   "region": "Morogoro"
+  },
   "member_keys": [
    "11279e3af0b91992#0",
+   "9e1a93881f83e7e9#1",
+   "9f8b8bf513f433db#0",
    "bbb6d041cc2254b2#0",
-   "f3b5308fe5ab3b25#0"
-  ],
-  "note": "4 deaths per President and police statements, 3 of them police officers"
+   "ed01743d0745b566#0",
+   "f3b5308fe5ab3b25#0",
+   "f8b9b7e344d9513a#1"
+  ]
  },
  "ec63988911a4": {
   "at": "2026-11-26T17:24:23+00:00",

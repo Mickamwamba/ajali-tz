@@ -3,7 +3,8 @@
 Two crash records are the same crash when all of these hold:
   - same region, and crash dates at most 2 days apart
   - their vehicles overlap by family (bus~minibus, lorry~fuel tanker, car~pickup); unknown vehicles match anything
-  - if both name a district, it is the same district
+  - if both name a district, it is the same district, unless they also state the same death toll
+    (outlets sometimes name different districts for a crash near a border)
   - they do not come from the same article (an article listing two crashes means two crashes)
 
 The merged crash keeps the highest stated death and injury counts (tolls rise as reports update), the
@@ -63,21 +64,32 @@ def same_crash(a: dict, b: dict) -> bool:
     if fa and fb and not fa & fb and "other" not in fa | fb:  # "other" is an unidentified vehicle: matches anything
         return False
     xa, xb = a["geo"]["district"], b["geo"]["district"]
-    return not (xa and xb and xa != xb)
+    if xa and xb and xa != xb:
+        # Outlets sometimes name different districts for one crash near a border (e.g. Miti Bora, between
+        # Kilosa and Mvomero). Same region, dates within 2 days, same stated death toll and overlapping
+        # vehicles is strong enough evidence that it is one crash.
+        same_toll = a.get("deaths") is not None and a.get("deaths") == b.get("deaths")
+        return same_toll
+    return True
 
 
 def cluster(recs: list[dict]) -> list[list[dict]]:
-    """Each record joins the cluster it matches best (closest date); a cluster never holds two records
-    from the same article, and every member must match the newcomer."""
+    """Each record joins the cluster where it matches the most members (then the closest date). It needs
+    to match at least one member, not all: different outlets report different details (3 vs 4 deaths,
+    Kilosa vs Mvomero), and one good match is enough. A cluster never holds two records from the same
+    article, because an article that lists two crashes means two crashes."""
     clusters: list[list[dict]] = []
     for r in sorted(recs, key=lambda r: (r.get("crash_date") or "", r["_key"])):
-        best, best_gap = None, None
+        best, best_score = None, None
         for c in clusters:
-            if any(m["_article"] == r["_article"] for m in c) or not all(same_crash(m, r) for m in c):
+            if any(m["_article"] == r["_article"] for m in c):
                 continue
-            gap = min(abs((day(m) - day(r)).days) for m in c)
-            if best is None or gap < best_gap:
-                best, best_gap = c, gap
+            matches = sum(same_crash(m, r) for m in c)
+            if not matches:
+                continue
+            score = (matches, -min(abs((day(m) - day(r)).days) for m in c))
+            if best is None or score > best_score:
+                best, best_score = c, score
         if best is None:
             clusters.append([r])
         else:
