@@ -1,6 +1,6 @@
 [
  {
-  "crash_id": "28405801795b",
+  "crash_id": "8d248c46337c",
   "crash_date": "2026-12-06",
   "region": "Kilimanjaro",
   "district": "Mwanga",
@@ -19,11 +19,23 @@
    "driver",
    "passenger"
   ],
-  "cause": "fatigue",
-  "cause_text": "Driver fatigue; Alphard driver attempted to overtake a vehicle before colliding with a lorry",
+  "cause": "careless_overtaking",
+  "cause_text": "Small car overtook other vehicles at high speed before head-on collision with lorry",
   "confidence": 0.9,
-  "n_sources": 1,
+  "n_sources": 3,
   "sources": [
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
+    "outlet": "Mwananchi",
+    "title": "Ajali nyingine yaua watu wanane Kilimanjaro",
+    "published_at": "2026-12-06T14:45:00+00:00"
+   },
+   {
+    "url": "https://www.thecitizen.co.tz/tanzania/news/national/eight-killed-in-head-on-collision-in-kilimanjaro-11241654",
+    "outlet": "The Citizen",
+    "title": "Eight killed in head-on collision in Kilimanjaro",
+    "published_at": "2026-12-06T17:23:13+00:00"
+   },
    {
     "url": "https://globalpublishers.co.tz/2026/12/06/simanzi-wanakwaya-8-wa-agape-gospel-band-wafariki-ajalini-kilimanjaro/",
     "outlet": "Global Publishers",
@@ -33,6 +45,8 @@
   ],
   "flags": [],
   "member_keys": [
+   "4ee04637331fd893#0",
+   "aeed50a6b4799208#0",
    "d560b316a077ee04#0"
   ]
  },
@@ -50,23 +64,32 @@
    "bus",
    "lorry"
   ],
-  "deaths": 3,
+  "deaths": 4,
   "injuries": 11,
   "victim_types": [],
   "cause": "other",
   "cause_text": "Bus driver negligence while trying to avoid a pothole; head-on collision",
   "confidence": 0.8,
-  "n_sources": 1,
+  "n_sources": 2,
   "sources": [
    {
     "url": "https://globalpublishers.co.tz/2026/12/04/watu-3-wafariki-11-wajeruhiwa-ajali-ya-basi-la-ozaiko-na-lori-tabora/",
     "outlet": "Global Publishers",
     "title": "Watu 3 Wafariki, 11 Wajeruhiwa Ajali ya Basi la Ozaiko na Lori Tabora",
     "published_at": "2026-12-04T07:47:22+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
+    "outlet": "Mwananchi",
+    "title": "Ajali nyingine yaua watu wanane Kilimanjaro",
+    "published_at": "2026-12-06T14:45:00+00:00"
    }
   ],
-  "flags": [],
+  "flags": [
+   "sources give different death tolls: [3, 4]"
+  ],
   "member_keys": [
+   "4ee04637331fd893#1",
    "d0721c306e75bf7a#0"
   ]
  },
@@ -130,7 +153,7 @@
   "cause": "other",
   "cause_text": "Minibus driver allegedly entered main road from feeder road without ensuring safety",
   "confidence": 0.9,
-  "n_sources": 5,
+  "n_sources": 6,
   "sources": [
    {
     "url": "https://dailynews.co.tz/21-people-perish-in-a-road-carnage-along-iringa-mbeya-highway/",
@@ -161,17 +184,59 @@
     "outlet": "Daily News",
     "title": "Iringa mourns 23 victims of deadly road crash",
     "published_at": "2026-11-13T07:10:26+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
+    "outlet": "Mwananchi",
+    "title": "Ajali nyingine yaua watu wanane Kilimanjaro",
+    "published_at": "2026-12-06T14:45:00+00:00"
    }
   ],
   "flags": [
    "sources give different death tolls: [21, 23]"
   ],
   "member_keys": [
+   "4ee04637331fd893#2",
    "5491e0d1a33c6009#0",
    "8818364009e80ce4#0",
    "a859fe736a1fb7db#0",
    "b9ef88514e6560e1#0",
    "c1ca47affc715e77#0"
+  ]
+ },
+ {
+  "crash_id": "b3aa3e5ecef7",
+  "crash_date": "2026-11-03",
+  "region": "Dar es Salaam",
+  "district": "Kinondoni",
+  "district_pcode": "TZ0701",
+  "lat": -6.7191,
+  "lon": 39.1466,
+  "location_level": "district",
+  "place": "Magomeni Kanisani",
+  "vehicles": [
+   "lorry",
+   "bajaji",
+   "motorcycle"
+  ],
+  "deaths": 3,
+  "injuries": null,
+  "victim_types": [],
+  "cause": "other",
+  "cause_text": "Lorry lost control and hit a bajaji and a motorcycle",
+  "confidence": 0.7,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
+    "outlet": "Mwananchi",
+    "title": "Ajali nyingine yaua watu wanane Kilimanjaro",
+    "published_at": "2026-12-06T14:45:00+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "4ee04637331fd893#3"
   ]
  },
  {
@@ -400,7 +465,7 @@
   "cause": "careless_overtaking",
   "cause_text": "Timber truck driver reportedly overtook other vehicles without adequate care",
   "confidence": 0.8,
-  "n_sources": 5,
+  "n_sources": 6,
   "sources": [
    {
     "url": "https://globalpublishers.co.tz/2026/10/09/morogoro-yatikiswa-na-ajali-mbili-usiku-mmoja-zaidi-ya-30-wadaiwa-kufa-polisi-wafunguka-video/",
@@ -431,6 +496,12 @@
     "outlet": "The Chanzo",
     "title": "Mourning in Morogoro: 32 Killed in Two Crashes as Families Wait to Bury the Dead",
     "published_at": "2026-10-10T07:43:19+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
+    "outlet": "Mwananchi",
+    "title": "Ajali nyingine yaua watu wanane Kilimanjaro",
+    "published_at": "2026-12-06T14:45:00+00:00"
    }
   ],
   "flags": [
@@ -438,6 +509,7 @@
   ],
   "member_keys": [
    "11279e3af0b91992#1",
+   "4ee04637331fd893#4",
    "9e1a93881f83e7e9#0",
    "9f8b8bf513f433db#1",
    "bbb6d041cc2254b2#1",

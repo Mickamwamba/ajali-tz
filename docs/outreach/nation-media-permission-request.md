@@ -15,9 +15,9 @@ tracks road crashes in Tanzania. It puts official Police/NBS figures and WHO est
 log of individual crashes reported in the news, so that the public, journalists and road safety
 organisations can see the full scale of road deaths.
 
-Until 2 December, our system read the RSS feeds of The Citizen and Mwananchi a few times a day to find
-reports of road crashes. Since your sites changed their robots.txt to allow only search engines, we have
-paused this, and we would like to ask for your permission to continue.
+Our system reads the RSS feeds of The Citizen and Mwananchi a few times a day to find reports of road
+crashes. We noticed that on 2 December your sites changed their robots.txt to allow only search engines,
+and we would like to ask for your permission to continue.
 
 What we do, and what we do not do:
 

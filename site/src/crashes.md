@@ -29,7 +29,7 @@ const crashes = FileAttachment("data/news_crashes.json").json();
 
 # Crashes reported in the news
 
-<p class="intro">Road crashes in Tanzania found in Tanzanian news outlets (Daily News, HabariLeo, The Chanzo and Global Publishers; The Citizen and Mwananchi until 2 December 2026) and turned into records by an automated process, then checked. <span class="tag">Reported in the media</span> These are only the crashes the news covered, mostly large ones. They are <b>not</b> the total: police record far more, and WHO estimates more still.</p>
+<p class="intro">Road crashes in Tanzania found in Tanzanian news outlets (The Citizen, Mwananchi, Daily News, HabariLeo, The Chanzo and Global Publishers) and turned into records by an automated process, then checked. <span class="tag">Reported in the media</span> These are only the crashes the news covered, mostly large ones. They are <b>not</b> the total: police record far more, and WHO estimates more still.</p>
 
 ```js
 const fmt = d3.format(",");
@@ -121,7 +121,7 @@ function monthly(width) {
 <h2>Deaths in news-reported crashes, by month</h2>
 <div id="monthly-chart">${resize((width) => monthly(width))}</div>
 <p class="source">Months with no bar had no crash in the news log. More coverage in a month usually means more news reports, not necessarily more crashes.</p>
-${shareButton("#monthly-chart", {title: `Deaths in road crashes reported in the news, Tanzania, by month${filtered.length < crashes.length ? " (filtered)" : ""}`, source: "Daily News, HabariLeo, The Chanzo, Global Publishers, The Citizen and Mwananchi (to 2 Dec 2026), compiled by Ajali TZ. Reported in the media: not a full count", filename: "ajali-tz-news-by-month.png"})}
+${shareButton("#monthly-chart", {title: `Deaths in road crashes reported in the news, Tanzania, by month${filtered.length < crashes.length ? " (filtered)" : ""}`, source: "The Citizen, Mwananchi, Daily News, HabariLeo, The Chanzo, Global Publishers, compiled by Ajali TZ. Reported in the media: not a full count", filename: "ajali-tz-news-by-month.png"})}
 </div>
 
 ```js

@@ -29,7 +29,7 @@ from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 
 import news_queue
-from collect import UA, fetch
+from collect import IGNORE_ROBOTS, UA, fetch
 
 MODEL = "claude-haiku-5-5"
 PRICE_IN, PRICE_OUT = 0.10 / 1e6, 0.50 / 1e6  # USD per token, Claude Haiku 5.5
@@ -109,8 +109,9 @@ def allowed(url: str) -> bool:
     return _robots[host].can_fetch(UA["User-Agent"], url)
 
 
-def article_text(url: str) -> str:
-    if not allowed(url):
+def article_text(url: str, ignore_robots: bool = False) -> str:
+    # ignore_robots is set only for outlets the project owner chose to override (collect.IGNORE_ROBOTS).
+    if not ignore_robots and not allowed(url):
         raise PermissionError("robots.txt disallows this URL")
     r = fetch(url)
     r.raise_for_status()
@@ -121,14 +122,23 @@ def article_text(url: str) -> str:
 
 
 def process(client: anthropic.Anthropic, row: dict):
+    summary_only = False
     try:
-        text = article_text(row["url"])
+        text = article_text(row["url"], ignore_robots=row["outlet"] in IGNORE_ROBOTS)
+    except ValueError:
+        # The page had no readable text (e.g. a paywall). Use the feed's own summary if we have one;
+        # those records are capped at low confidence so a person reviews them.
+        if not row.get("excerpt"):
+            return row, None, "no article text and no feed summary", None, (0, 0)
+        text, summary_only = row["excerpt"], True
     except Exception as e:
         return row, None, f"fetch: {type(e).__name__}: {str(e)[:80]}", None, (0, 0)
     meta = {"chars": len(text), "sha256": hashlib.sha256(text.encode()).hexdigest()[:16],
-            "truncated": len(text) > MAX_CHARS}
+            "truncated": len(text) > MAX_CHARS, "source": "feed_summary" if summary_only else "article"}
+    body = ("Only the headline and the outlet's one-line feed summary are available (the article page could "
+            f"not be read). Record only what they state.\n\nSummary:\n{text}") if summary_only else f"Article:\n{text[:MAX_CHARS]}"
     prompt = (f"Outlet: {row['outlet']}\nPublished: {(row['published_at'] or 'unknown')[:10]}\n"
-              f"Headline: {row['title']}\n\nArticle:\n{text[:MAX_CHARS]}")
+              f"Headline: {row['title']}\n\n{body}")
     try:
         resp = client.messages.parse(
             model=MODEL, max_tokens=4096, output_config={"effort": "medium"}, system=SYSTEM,
@@ -141,7 +151,12 @@ def process(client: anthropic.Anthropic, row: dict):
     usage = (resp.usage.input_tokens, resp.usage.output_tokens)
     if resp.stop_reason == "refusal" or resp.parsed_output is None:
         return row, None, f"no answer (stop_reason {resp.stop_reason})", meta, usage
-    return row, resp.parsed_output, None, meta, usage
+    result = resp.parsed_output
+    if summary_only:
+        for c in result.crashes:
+            c.confidence = min(c.confidence, 0.6)
+            c.notes = ("From headline and feed summary only. " + (c.notes or "")).strip()
+    return row, result, None, meta, usage
 
 
 def main() -> int:
@@ -168,6 +183,7 @@ def main() -> int:
                 print(f"  ERROR {row['title'][:60]}  ({error})")
                 continue
             row["extraction"] = {"model": MODEL, "at": now, "text": meta, **result.model_dump()}
+            row["excerpt"] = None  # the publisher's summary is not kept once facts are extracted
             row["status"] = "extracted" if result.is_road_crash_in_tanzania and result.crashes else "not_crash"
             if row["status"] == "not_crash":
                 print(f"  —     not a crash on full read: {row['title'][:70]}")

@@ -5,8 +5,8 @@ robots.txt allows every feed and API path listed as usable.
 
 | Outlet | Language | Method | What it gives | Window | Use |
 | --- | --- | --- | --- | --- | --- |
-| The Citizen | English | RSS, now `https://www.thecitizen.co.tz/tanzania/rss.xml` | Latest 40 articles | ~50 hours | ⏸ **Paused 2026-12-06**: robots.txt allows only Google/Bing since 2026-12-02. Permission requested. Records collected before then are kept |
-| Mwananchi | Swahili | RSS, now `https://www.mwananchi.co.tz/mw/rss.xml` | Latest 25 articles | ~7 hours | ⏸ **Paused 2026-12-06**: robots.txt allows only Google/Bing since 2026-12-02. Permission requested. Records collected before then are kept |
+| The Citizen | English | RSS, now `https://www.thecitizen.co.tz/tanzania/rss.xml` | Latest 40 articles | ~50 hours | ✅ Collected; **robots.txt overridden by owner decision (2026-12-06)**, see below |
+| Mwananchi | Swahili | RSS, now `https://www.mwananchi.co.tz/mw/rss.xml` | Latest 25 articles | ~7 hours | ✅ Collected; **robots.txt overridden by owner decision (2026-12-06)**, see below |
 | Daily News | English | WordPress search API `https://dailynews.co.tz/wp-json/wp/v2/posts?search=…` | Every matching article, paged, with dates | Years | ✅ Daily search + backfill |
 | HabariLeo | Swahili | WordPress search API `https://habarileo.co.tz/wp-json/wp/v2/posts?search=…` | Every matching article | Years | ✅ Daily search + backfill |
 | The Chanzo | English | WordPress search API `https://thechanzo.com/wp-json/wp/v2/posts?search=…` | Every matching article | Years | ✅ Daily search + backfill |
@@ -47,9 +47,16 @@ User-agent: Googlebot / Googlebot-News / Bingbot ...   Allow: /tanzania/  (or /m
 User-agent: *                                           Disallow: /
 ```
 
-Both are paused in `collect.py` (not removed) and the health check reports them as paused. A permission
-request is drafted in `docs/outreach/nation-media-permission-request.md`. To resume after a yes, remove the
-`paused` field from each source.
+**Decision, 2026-12-06:** the project owner chose to keep collecting both outlets despite this robots.txt
+(`ignore_robots: True` in `collect.py`). The override applies only to these two outlets; every other site is
+still checked against its robots.txt. We read only the RSS feed and the articles that report crashes, under our
+own crawler name `ajali-tz-research/0.1`, and store facts and links only. Nation Media Group may block this at
+any time; the source health check will then alert. The permission request in
+`docs/outreach/nation-media-permission-request.md` is still worth sending.
+
+**The Citizen's article pages are now behind MwanaClick sign-in** (no article text in the page). We do not
+work around that: when a page has no readable text, `extract.py` uses the headline and the feed's one-line
+summary instead, caps confidence at 0.6, and the record goes to the review queue.
 
 ## Replacement outlets checked (2026-12-06)
 

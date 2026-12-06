@@ -35,13 +35,14 @@ TIMEOUT = 30
 PAUSE = 1.0  # seconds between requests to the same site
 
 SOURCES = [
-    # Nation Media Group sites. On 2026-12-02 both moved their feeds under /tanzania/ and /mw/ and changed
-    # robots.txt to allow only Google and Bing crawlers ("User-agent: * / Disallow: /"). Paused until the
-    # publisher gives permission; records collected before then are kept. To resume, remove "paused".
+    # Nation Media Group sites. On 2026-12-02 both moved their feeds under /tanzania/ and /mw/ and set
+    # robots.txt to allow only Google and Bing. On 2026-12-06 the project owner decided to keep collecting
+    # them anyway ("ignore_robots"): we read only the RSS feed and the few crash articles, under our own
+    # crawler name, and store facts and links only. A permission request is drafted in docs/outreach/.
     {"outlet": "The Citizen", "lang": "en", "kind": "rss", "url": "https://www.thecitizen.co.tz/tanzania/rss.xml",
-     "paused": "robots.txt disallows non-search crawlers since 2026-12-02; permission requested"},
+     "ignore_robots": True},
     {"outlet": "Mwananchi", "lang": "sw", "kind": "rss", "url": "https://www.mwananchi.co.tz/mw/rss.xml",
-     "paused": "robots.txt disallows non-search crawlers since 2026-12-02; permission requested"},
+     "ignore_robots": True},
     {"outlet": "Daily News", "lang": "en", "kind": "wp", "url": "https://dailynews.co.tz", "terms": ["accident", "crash", "collision"]},
     {"outlet": "HabariLeo", "lang": "sw", "kind": "wp", "url": "https://habarileo.co.tz", "terms": ["ajali"]},
     {"outlet": "The Chanzo", "lang": "en", "kind": "wp", "url": "https://thechanzo.com", "terms": ["accident", "crash", "collision"]},
@@ -62,6 +63,9 @@ KEYWORDS = {
            "kupinduka", "lilipinduka", "ilipinduka", "barabarani", "watembea kwa miguu", "mtembea kwa miguu",
            "usalama barabarani"],
 }
+# Outlets whose robots.txt the project owner chose to override (see the comment in SOURCES).
+IGNORE_ROBOTS = {src["outlet"] for src in SOURCES if src.get("ignore_robots")}
+
 # One pattern for both languages: English articles quote Swahili and the reverse.
 ANY = re.compile(r"\b(" + "|".join(re.escape(k) for words in KEYWORDS.values() for k in words) + r")\b", re.I)
 

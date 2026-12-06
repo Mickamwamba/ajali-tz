@@ -113,8 +113,10 @@ def main() -> int:
                 print(f"  ERROR  {row['title'][:70]}  ({error})")
                 continue
             row["filter"] = {"category": result.category, "reason": result.reason, "model": MODEL, "at": now}
-            row["excerpt"] = None  # publisher's text is only needed for screening
             row["status"] = "relevant" if result.category == "road_crash" else "rejected"
+            if row["status"] == "rejected":
+                row["excerpt"] = None  # publisher's text is only needed for screening (kept for relevant
+                                       # articles until extraction, which may fall back to it)
             counts[result.category] = counts.get(result.category, 0) + 1
             mark = "✓" if row["status"] == "relevant" else " "
             print(f"  {mark} {result.category:21} {row['title'][:70]}")
