@@ -25,8 +25,9 @@ concurrency:
 
 jobs:
   build:
-    # After the news pipeline, deploy only if it succeeded (a failed run changed no data).
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    # After the news pipeline, deploy unless it was cancelled: the pipeline commits its data before the
+    # source health check, so a run that "fails" on a health alert still has new data to publish.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
