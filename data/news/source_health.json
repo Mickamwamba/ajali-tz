@@ -1,38 +1,37 @@
 {
  "Daily News": {
   "items": 0,
-  "last_ok": "2026-12-06T17:58:15+00:00",
+  "last_ok": "2026-12-06T20:29:19+00:00",
   "method": "wp",
   "url": "https://dailynews.co.tz"
  },
  "Global Publishers": {
   "items": 3,
-  "last_ok": "2026-12-06T17:58:15+00:00",
+  "last_ok": "2026-12-06T20:29:19+00:00",
   "method": "wp",
   "url": "https://globalpublishers.co.tz"
  },
  "HabariLeo": {
   "items": 1,
-  "last_ok": "2026-12-06T17:58:15+00:00",
+  "last_ok": "2026-12-06T20:29:19+00:00",
   "method": "wp",
   "url": "https://habarileo.co.tz"
  },
  "Mwananchi": {
   "items": 25,
-  "last_ok": "2026-12-06T17:58:15+00:00",
+  "last_ok": "2026-12-06T20:29:19+00:00",
   "method": "rss",
   "url": "https://www.mwananchi.co.tz/mw/rss.xml"
  },
  "The Chanzo": {
   "items": 0,
-  "last_error": "2026-12-06T17:58:15+00:00: ConnectionError: HTTPSConnectionPool(host='thechanzo.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=accident",
-  "last_ok": "2026-12-06T17:53:32+00:00",
+  "last_ok": "2026-12-06T20:29:19+00:00",
   "method": "wp",
   "url": "https://thechanzo.com"
  },
  "The Citizen": {
   "items": 40,
-  "last_ok": "2026-12-06T17:58:15+00:00",
+  "last_ok": "2026-12-06T20:29:19+00:00",
   "method": "rss",
   "url": "https://www.thecitizen.co.tz/tanzania/rss.xml"
  }
