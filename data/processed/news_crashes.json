@@ -1,50 +1,5 @@
 [
  {
-  "crash_id": "8d248c46337c",
-  "crash_date": "2026-12-06",
-  "region": "Kilimanjaro",
-  "district": "Mwanga",
-  "place": "Malage, Kisangara",
-  "lat": -3.6834,
-  "lon": 37.6048,
-  "location_level": "district",
-  "vehicles": [
-   "minibus",
-   "lorry"
-  ],
-  "deaths": 8,
-  "injuries": 2,
-  "victim_types": [
-   "driver",
-   "passenger"
-  ],
-  "reported_cause": "careless_overtaking",
-  "cause_detail": "Small car overtook other vehicles at high speed before head-on collision with lorry",
-  "n_sources": 3,
-  "sources": [
-   {
-    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
-    "outlet": "Mwananchi",
-    "title": "Ajali nyingine yaua watu wanane Kilimanjaro",
-    "published_at": "2026-12-06T14:45:00+00:00"
-   },
-   {
-    "url": "https://www.thecitizen.co.tz/tanzania/news/national/eight-killed-in-head-on-collision-in-kilimanjaro-11241654",
-    "outlet": "The Citizen",
-    "title": "Eight killed in head-on collision in Kilimanjaro",
-    "published_at": "2026-12-06T17:23:13+00:00"
-   },
-   {
-    "url": "https://globalpublishers.co.tz/2026/12/06/simanzi-wanakwaya-8-wa-agape-gospel-band-wafariki-ajalini-kilimanjaro/",
-    "outlet": "Global Publishers",
-    "title": "Simanzi! Wanakwaya 8 wa Agape Gospel Band Wafariki Ajalini Kilimanjaro",
-    "published_at": "2026-12-06T17:23:36+00:00"
-   }
-  ],
-  "confidence": 0.9,
-  "review_status": "auto-approved"
- },
- {
   "crash_id": "4b308b96d3f6",
   "crash_date": "2026-11-20",
   "region": "Pwani",
@@ -1779,5 +1734,36 @@
   ],
   "confidence": 0.9,
   "review_status": "approved"
+ },
+ {
+  "crash_id": "56f11d013eb6",
+  "crash_date": "2025-03-30",
+  "region": "Kilimanjaro",
+  "district": "Same",
+  "place": "Bangalala",
+  "lat": -4.2044,
+  "lon": 37.92,
+  "location_level": "district",
+  "vehicles": [
+   "minibus"
+  ],
+  "deaths": 6,
+  "injuries": 23,
+  "victim_types": [
+   "passenger"
+  ],
+  "reported_cause": "not_reported",
+  "cause_detail": null,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://www.mwananchi.co.tz/mw/burudani/ajali-zinavyochinja-vikundi-vya-muziki-11242072",
+    "outlet": "Mwananchi",
+    "title": "Ajali zinavyochinja vikundi vya muziki",
+    "published_at": "2026-12-07T13:03:16+00:00"
+   }
+  ],
+  "confidence": 0.85,
+  "review_status": "auto-approved"
  }
 ]

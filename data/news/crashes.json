@@ -1,5 +1,78 @@
 [
  {
+  "crash_id": "dca8b1fd0cdd",
+  "crash_date": "2026-12-07",
+  "region": null,
+  "district": null,
+  "district_pcode": null,
+  "lat": null,
+  "lon": null,
+  "location_level": "none",
+  "place": null,
+  "vehicles": [
+   "car",
+   "lorry"
+  ],
+  "deaths": 9,
+  "injuries": null,
+  "victim_types": [
+   "passenger"
+  ],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.75,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/aliyekuwa-majeruhi-ajali-ya-wanakwaya-wa-agape-afariki-dunia-11241878",
+    "outlet": "Mwananchi",
+    "title": "Aliyekuwa majeruhi ajali ya wanakwaya wa Agape afariki dunia",
+    "published_at": "2026-12-07T06:00:00+00:00"
+   }
+  ],
+  "flags": [
+   "no exact date"
+  ],
+  "member_keys": [
+   "4e4f2093aecaac21#0"
+  ]
+ },
+ {
+  "crash_id": "af260ccd98d0",
+  "crash_date": "2026-12-07",
+  "region": null,
+  "district": null,
+  "district_pcode": null,
+  "lat": null,
+  "lon": null,
+  "location_level": "none",
+  "place": null,
+  "vehicles": [
+   "lorry"
+  ],
+  "deaths": 9,
+  "injuries": null,
+  "victim_types": [],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.4,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/dereva-wa-lori-asimulia-sekunde-za-ajali-iliyoua-wanakwaya-tisa-11242260",
+    "outlet": "Mwananchi",
+    "title": "Dereva wa lori asimulia sekunde za ajali iliyoua wanakwaya tisa",
+    "published_at": "2026-12-07T12:45:00+00:00"
+   }
+  ],
+  "flags": [
+   "no exact date"
+  ],
+  "member_keys": [
+   "9bb55d51cbf14ea6#0"
+  ]
+ },
+ {
   "crash_id": "8d248c46337c",
   "crash_date": "2026-12-06",
   "region": "Kilimanjaro",
@@ -13,7 +86,7 @@
    "minibus",
    "lorry"
   ],
-  "deaths": 8,
+  "deaths": 9,
   "injuries": 2,
   "victim_types": [
    "driver",
@@ -22,7 +95,7 @@
   "cause": "careless_overtaking",
   "cause_text": "Small car overtook other vehicles at high speed before head-on collision with lorry",
   "confidence": 0.9,
-  "n_sources": 3,
+  "n_sources": 7,
   "sources": [
    {
     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
@@ -41,13 +114,44 @@
     "outlet": "Global Publishers",
     "title": "Simanzi! Wanakwaya 8 wa Agape Gospel Band Wafariki Ajalini Kilimanjaro",
     "published_at": "2026-12-06T17:23:36+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/07/simanzi-wanakwaya-8-wa-agape-wafariki-ajalini-kilimanjaro-polisi-wafunguka-video/",
+    "outlet": "Global Publishers",
+    "title": "Simanzi! Wanakwaya 8 wa Agape Wafariki Ajalini Kilimanjaro, Polisi Wafunguka – Video",
+    "published_at": "2026-12-06T23:00:36+00:00"
+   },
+   {
+    "url": "https://thechanzo.com/2026/12/07/grief-as-nine-agape-gospel-band-members-die-in-kilimanjaro-road-crash/",
+    "outlet": "The Chanzo",
+    "title": "Grief as Nine Agape Gospel Band Members Die in Kilimanjaro Road Crash",
+    "published_at": "2026-12-07T05:31:00+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/07/idadi-ya-vifo-agape-gospel-band-yafikia-tisa-daniel-bahizile-afariki-hospitali-ya-mawenzi-video/",
+    "outlet": "Global Publishers",
+    "title": "Idadi ya Vifo Agape Gospel Band Yafikia Tisa, Daniel Bahizile Afariki Hospitali ya Mawenzi – Video",
+    "published_at": "2026-12-07T06:10:27+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/burudani/ajali-zinavyochinja-vikundi-vya-muziki-11242072",
+    "outlet": "Mwananchi",
+    "title": "Ajali zinavyochinja vikundi vya muziki",
+    "published_at": "2026-12-07T13:03:16+00:00"
    }
   ],
-  "flags": [],
+  "flags": [
+   "sources give different death tolls: [8, 9]",
+   "sources give different dates"
+  ],
   "member_keys": [
+   "3006b90c0b65101b#0",
+   "46cc6715e7a407a7#0",
    "4ee04637331fd893#0",
    "aeed50a6b4799208#0",
-   "d560b316a077ee04#0"
+   "d560b316a077ee04#0",
+   "d962ce43ee35f485#0",
+   "f98eb4a45cb50c58#0"
   ]
  },
  {
@@ -2115,6 +2219,79 @@
   ],
   "member_keys": [
    "fb2002ed052ab672#0"
+  ]
+ },
+ {
+  "crash_id": "56f11d013eb6",
+  "crash_date": "2025-03-30",
+  "region": "Kilimanjaro",
+  "district": "Same",
+  "district_pcode": "TZ0303",
+  "lat": -4.2044,
+  "lon": 37.92,
+  "location_level": "district",
+  "place": "Bangalala",
+  "vehicles": [
+   "minibus"
+  ],
+  "deaths": 6,
+  "injuries": 23,
+  "victim_types": [
+   "passenger"
+  ],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.85,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://www.mwananchi.co.tz/mw/burudani/ajali-zinavyochinja-vikundi-vya-muziki-11242072",
+    "outlet": "Mwananchi",
+    "title": "Ajali zinavyochinja vikundi vya muziki",
+    "published_at": "2026-12-07T13:03:16+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "46cc6715e7a407a7#1"
+  ]
+ },
+ {
+  "crash_id": "30066dc53ce9",
+  "crash_date": "2011-03-01",
+  "region": "Morogoro",
+  "district": "Kilosa",
+  "district_pcode": "TZ0501",
+  "lat": -6.9574,
+  "lon": 36.9203,
+  "location_level": "district",
+  "place": "Mikumi",
+  "vehicles": [
+   "car",
+   "lorry"
+  ],
+  "deaths": 13,
+  "injuries": null,
+  "victim_types": [
+   "passenger"
+  ],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.6,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://www.mwananchi.co.tz/mw/burudani/ajali-zinavyochinja-vikundi-vya-muziki-11242072",
+    "outlet": "Mwananchi",
+    "title": "Ajali zinavyochinja vikundi vya muziki",
+    "published_at": "2026-12-07T13:03:16+00:00"
+   }
+  ],
+  "flags": [
+   "no exact date"
+  ],
+  "member_keys": [
+   "46cc6715e7a407a7#2"
   ]
  }
 ]
