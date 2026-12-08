@@ -95,7 +95,7 @@
   "cause": "careless_overtaking",
   "cause_text": "Small car overtook other vehicles at high speed before head-on collision with lorry",
   "confidence": 0.9,
-  "n_sources": 7,
+  "n_sources": 10,
   "sources": [
    {
     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
@@ -128,16 +128,34 @@
     "published_at": "2026-12-07T05:31:00+00:00"
    },
    {
+    "url": "https://dailynews.co.tz/eight-die-in-kilimanjaro-road-crash/",
+    "outlet": "Daily News",
+    "title": "Eight die in Kilimanjaro road crash",
+    "published_at": "2026-12-07T05:47:19+00:00"
+   },
+   {
     "url": "https://globalpublishers.co.tz/2026/12/07/idadi-ya-vifo-agape-gospel-band-yafikia-tisa-daniel-bahizile-afariki-hospitali-ya-mawenzi-video/",
     "outlet": "Global Publishers",
     "title": "Idadi ya Vifo Agape Gospel Band Yafikia Tisa, Daniel Bahizile Afariki Hospitali ya Mawenzi – Video",
     "published_at": "2026-12-07T06:10:27+00:00"
    },
    {
+    "url": "https://dailynews.co.tz/dr-samia-leads-tanzanian-in-mourning-the-deaths-of-agape-band-singers/",
+    "outlet": "Daily News",
+    "title": "Dr Samia leads Tanzanian in mourning the deaths of Agape Band singers",
+    "published_at": "2026-12-07T10:15:45+00:00"
+   },
+   {
     "url": "https://www.mwananchi.co.tz/mw/burudani/ajali-zinavyochinja-vikundi-vya-muziki-11242072",
     "outlet": "Mwananchi",
     "title": "Ajali zinavyochinja vikundi vya muziki",
     "published_at": "2026-12-07T13:03:16+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/07/shigongo-asikitishwa-na-ndoto-za-vijana-wa-agape-kukatika-ghafla-video/",
+    "outlet": "Global Publishers",
+    "title": "Video: Shigongo Asikitishwa na Ndoto za Vijana wa Agape Kukatika Ghafla",
+    "published_at": "2026-12-07T16:30:20+00:00"
    }
   ],
   "flags": [
@@ -148,6 +166,9 @@
    "3006b90c0b65101b#0",
    "46cc6715e7a407a7#0",
    "4ee04637331fd893#0",
+   "7eb985be81dab231#0",
+   "7fcd83c4a2229720#0",
+   "93837dff2f24c48f#0",
    "aeed50a6b4799208#0",
    "d560b316a077ee04#0",
    "d962ce43ee35f485#0",
