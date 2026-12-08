@@ -81,7 +81,7 @@
   "lat": -3.6834,
   "lon": 37.6048,
   "location_level": "district",
-  "place": "Malage, Kisangara",
+  "place": "Kisangara area",
   "vehicles": [
    "minibus",
    "lorry"
@@ -95,7 +95,7 @@
   "cause": "careless_overtaking",
   "cause_text": "Small car overtook other vehicles at high speed before head-on collision with lorry",
   "confidence": 0.9,
-  "n_sources": 10,
+  "n_sources": 12,
   "sources": [
    {
     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
@@ -156,6 +156,18 @@
     "outlet": "Global Publishers",
     "title": "Video: Shigongo Asikitishwa na Ndoto za Vijana wa Agape Kukatika Ghafla",
     "published_at": "2026-12-07T16:30:20+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/burudani/simulizi-za-marafiki-ndugu-wanakwaya-waliokufa-kwa-ajali-11243938",
+    "outlet": "Mwananchi",
+    "title": "Simulizi za marafiki, ndugu wanakwaya waliokufa kwa ajali",
+    "published_at": "2026-12-08T12:45:00+00:00"
+   },
+   {
+    "url": "https://dailynews.co.tz/pm-calls-for-greater-caution-in-driving-to-prevent-road-carnage-after-the-loss-of-agape-band-singers/",
+    "outlet": "Daily News",
+    "title": "PM calls for greater caution in driving to prevent road carnage after the loss of Agape Band singers",
+    "published_at": "2026-12-08T13:27:17+00:00"
    }
   ],
   "flags": [
@@ -163,6 +175,7 @@
    "sources give different dates"
   ],
   "member_keys": [
+   "1afe8c1be8131d27#0",
    "3006b90c0b65101b#0",
    "46cc6715e7a407a7#0",
    "4ee04637331fd893#0",
@@ -170,6 +183,7 @@
    "7fcd83c4a2229720#0",
    "93837dff2f24c48f#0",
    "aeed50a6b4799208#0",
+   "cd92f95526cb3c52#0",
    "d560b316a077ee04#0",
    "d962ce43ee35f485#0",
    "f98eb4a45cb50c58#0"
