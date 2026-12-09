@@ -1,5 +1,44 @@
 [
  {
+  "crash_id": "b9ff80695661",
+  "crash_date": "2026-12-09",
+  "region": "Iringa",
+  "district": "Mufindi",
+  "place": "Ihemi, Kata ya Mgama, Iringa–Mbeya highway",
+  "lat": -8.57,
+  "lon": 35.2796,
+  "location_level": "district",
+  "vehicles": [
+   "car",
+   "lorry"
+  ],
+  "deaths": 2,
+  "injuries": 4,
+  "victim_types": [
+   "driver",
+   "passenger"
+  ],
+  "reported_cause": "dangerous_driving",
+  "cause_detail": "Car driver lost control and veered into the lorry's lane, police say",
+  "n_sources": 2,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/09/watu-wawili-wafariki-wengine-wanne-wajeruhiwa-ajali-ya-iringa-njombe/",
+    "outlet": "Global Publishers",
+    "title": "Watu Wawili Wafariki, Wengine Wanne Wajeruhiwa Ajali Ya Iringa–Njombe",
+    "published_at": "2026-12-09T15:11:01+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-wawili-iringa-wakati-taifa-likiomboleza-wanakwaya-11244914",
+    "outlet": "Mwananchi",
+    "title": "Ajali nyingine yaua wawili Iringa wakati Taifa likiomboleza wanakwaya",
+    "published_at": "2026-12-09T15:30:00+00:00"
+   }
+  ],
+  "confidence": 0.9,
+  "review_status": "auto-approved"
+ },
+ {
   "crash_id": "4b308b96d3f6",
   "crash_date": "2026-11-20",
   "region": "Pwani",

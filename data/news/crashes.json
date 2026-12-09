@@ -1,5 +1,49 @@
 [
  {
+  "crash_id": "b9ff80695661",
+  "crash_date": "2026-12-09",
+  "region": "Iringa",
+  "district": "Mufindi",
+  "district_pcode": "TZ1102",
+  "lat": -8.57,
+  "lon": 35.2796,
+  "location_level": "district",
+  "place": "Ihemi, Kata ya Mgama, Iringa–Mbeya highway",
+  "vehicles": [
+   "car",
+   "lorry"
+  ],
+  "deaths": 2,
+  "injuries": 4,
+  "victim_types": [
+   "driver",
+   "passenger"
+  ],
+  "cause": "dangerous_driving",
+  "cause_text": "Car driver lost control and veered into the lorry's lane, police say",
+  "confidence": 0.9,
+  "n_sources": 2,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/09/watu-wawili-wafariki-wengine-wanne-wajeruhiwa-ajali-ya-iringa-njombe/",
+    "outlet": "Global Publishers",
+    "title": "Watu Wawili Wafariki, Wengine Wanne Wajeruhiwa Ajali Ya Iringa–Njombe",
+    "published_at": "2026-12-09T15:11:01+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-wawili-iringa-wakati-taifa-likiomboleza-wanakwaya-11244914",
+    "outlet": "Mwananchi",
+    "title": "Ajali nyingine yaua wawili Iringa wakati Taifa likiomboleza wanakwaya",
+    "published_at": "2026-12-09T15:30:00+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "51c3367ea149a3ac#0",
+   "8cfb40e5ed6ec4ea#0"
+  ]
+ },
+ {
   "crash_id": "dca8b1fd0cdd",
   "crash_date": "2026-12-07",
   "region": null,
@@ -92,10 +136,10 @@
    "driver",
    "passenger"
   ],
-  "cause": "careless_overtaking",
-  "cause_text": "Small car overtook other vehicles at high speed before head-on collision with lorry",
+  "cause": "fatigue",
+  "cause_text": "Driver fatigue; Alphard driver attempted to overtake a vehicle before colliding with a lorry",
   "confidence": 0.9,
-  "n_sources": 12,
+  "n_sources": 13,
   "sources": [
    {
     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
@@ -168,6 +212,12 @@
     "outlet": "Daily News",
     "title": "PM calls for greater caution in driving to prevent road carnage after the loss of Agape Band singers",
     "published_at": "2026-12-08T13:27:17+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/burudani/serikali-yakabidhi-miili-tisa-ya-wanakwaya-wa-agape-11244796",
+    "outlet": "Mwananchi",
+    "title": "Serikali yakabidhi miili tisa ya wanakwaya wa Agape",
+    "published_at": "2026-12-09T15:13:05+00:00"
    }
   ],
   "flags": [
@@ -178,6 +228,7 @@
    "1afe8c1be8131d27#0",
    "3006b90c0b65101b#0",
    "46cc6715e7a407a7#0",
+   "49e33e7e5270d5c4#0",
    "4ee04637331fd893#0",
    "7eb985be81dab231#0",
    "7fcd83c4a2229720#0",
