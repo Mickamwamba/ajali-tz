@@ -1,37 +1,37 @@
 {
  "Daily News": {
   "items": 9,
-  "last_ok": "2026-12-08T18:21:37+00:00",
+  "last_ok": "2026-12-09T05:42:35+00:00",
   "method": "wp",
   "url": "https://dailynews.co.tz"
  },
  "Global Publishers": {
-  "items": 11,
-  "last_ok": "2026-12-08T18:21:37+00:00",
+  "items": 10,
+  "last_ok": "2026-12-09T05:42:35+00:00",
   "method": "wp",
   "url": "https://globalpublishers.co.tz"
  },
  "HabariLeo": {
   "items": 2,
-  "last_ok": "2026-12-08T18:21:37+00:00",
+  "last_ok": "2026-12-09T05:42:35+00:00",
   "method": "wp",
   "url": "https://habarileo.co.tz"
  },
  "Mwananchi": {
   "items": 25,
-  "last_ok": "2026-12-08T18:21:37+00:00",
+  "last_ok": "2026-12-09T05:42:35+00:00",
   "method": "rss",
   "url": "https://www.mwananchi.co.tz/mw/rss.xml"
  },
  "The Chanzo": {
   "items": 3,
-  "last_ok": "2026-12-08T18:21:37+00:00",
+  "last_ok": "2026-12-09T05:42:35+00:00",
   "method": "wp",
   "url": "https://thechanzo.com"
  },
  "The Citizen": {
   "items": 40,
-  "last_ok": "2026-12-08T18:21:37+00:00",
+  "last_ok": "2026-12-09T05:42:35+00:00",
   "method": "rss",
   "url": "https://www.thecitizen.co.tz/tanzania/rss.xml"
  }
