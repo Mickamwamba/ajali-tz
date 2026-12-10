@@ -139,7 +139,7 @@
   "cause": "fatigue",
   "cause_text": "Driver fatigue; Alphard driver attempted to overtake a vehicle before colliding with a lorry",
   "confidence": 0.9,
-  "n_sources": 13,
+  "n_sources": 15,
   "sources": [
    {
     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
@@ -218,6 +218,18 @@
     "outlet": "Mwananchi",
     "title": "Serikali yakabidhi miili tisa ya wanakwaya wa Agape",
     "published_at": "2026-12-09T15:13:05+00:00"
+   },
+   {
+    "url": "https://thechanzo.com/2026/12/10/we-will-not-let-them-down-agape-mourners-honour-nine-lives-lost/",
+    "outlet": "The Chanzo",
+    "title": "‘We Will Not Let Them Down’: Agape Mourners Honour Nine Lives Lost",
+    "published_at": "2026-12-10T06:08:00+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/10/miili-ya-waimbaji-9-wa-agape-gospel-band-kuagwa-leo-viwanja-vya-posta-dar-live-video/",
+    "outlet": "Global Publishers",
+    "title": "Miili ya Waimbaji 9 wa Agape Gospel Band Kuagwa Leo Viwanja vya Posta, Dar – Live Video",
+    "published_at": "2026-12-10T09:23:56+00:00"
    }
   ],
   "flags": [
@@ -230,6 +242,8 @@
    "46cc6715e7a407a7#0",
    "49e33e7e5270d5c4#0",
    "4ee04637331fd893#0",
+   "6fdad856a42d8ff4#0",
+   "75a8993aa2180b0a#0",
    "7eb985be81dab231#0",
    "7fcd83c4a2229720#0",
    "93837dff2f24c48f#0",
