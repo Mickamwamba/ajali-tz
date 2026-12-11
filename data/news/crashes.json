@@ -139,7 +139,7 @@
   "cause": "fatigue",
   "cause_text": "Driver fatigue; Alphard driver attempted to overtake a vehicle before colliding with a lorry",
   "confidence": 0.9,
-  "n_sources": 15,
+  "n_sources": 16,
   "sources": [
    {
     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
@@ -230,6 +230,12 @@
     "outlet": "Global Publishers",
     "title": "Miili ya Waimbaji 9 wa Agape Gospel Band Kuagwa Leo Viwanja vya Posta, Dar – Live Video",
     "published_at": "2026-12-10T09:23:56+00:00"
+   },
+   {
+    "url": "https://dailynews.co.tz/tanzania-provides-23m-to-support-agape-gospel-bands-studio-comfort-families-of-deceased-singers/",
+    "outlet": "Daily News",
+    "title": "Tanzania provides 23m/- to support Agape Gospel Band’s studio, comfort families of deceased singers",
+    "published_at": "2026-12-10T14:13:47+00:00"
    }
   ],
   "flags": [
@@ -242,6 +248,7 @@
    "46cc6715e7a407a7#0",
    "49e33e7e5270d5c4#0",
    "4ee04637331fd893#0",
+   "6785f13d4f4435fd#0",
    "6fdad856a42d8ff4#0",
    "75a8993aa2180b0a#0",
    "7eb985be81dab231#0",
