@@ -134,12 +134,13 @@
   "injuries": 2,
   "victim_types": [
    "driver",
+   "other",
    "passenger"
   ],
   "cause": "fatigue",
   "cause_text": "Driver fatigue; Alphard driver attempted to overtake a vehicle before colliding with a lorry",
   "confidence": 0.9,
-  "n_sources": 16,
+  "n_sources": 17,
   "sources": [
    {
     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
@@ -236,6 +237,12 @@
     "outlet": "Daily News",
     "title": "Tanzania provides 23m/- to support Agape Gospel Band’s studio, comfort families of deceased singers",
     "published_at": "2026-12-10T14:13:47+00:00"
+   },
+   {
+    "url": "https://dailynews.co.tz/preventing-festive-season-road-crashes-who-told-mama-we-would-be-home-for-lunch/",
+    "outlet": "Daily News",
+    "title": "Preventing festive season road crashes: Who told Mama we would be home for lunch?",
+    "published_at": "2026-12-11T06:29:09+00:00"
    }
   ],
   "flags": [
@@ -248,6 +255,7 @@
    "46cc6715e7a407a7#0",
    "49e33e7e5270d5c4#0",
    "4ee04637331fd893#0",
+   "64e8a9d8dc48bb67#0",
    "6785f13d4f4435fd#0",
    "6fdad856a42d8ff4#0",
    "75a8993aa2180b0a#0",
