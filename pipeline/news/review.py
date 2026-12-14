@@ -75,10 +75,11 @@ def main(argv: list[str]) -> int:
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     if cmd == "list":
-        pending = [c for c in crashes if status(c, review)[0] == "pending"]
+        pending = [(c, status(c, review)[0]) for c in crashes]
+        pending = [(c, st) for c, st in pending if st in ("pending", "recheck")]
         print(f"{len(pending)} crashes waiting for review\n")
-        for c in pending:
-            print(line(c))
+        for c, st in pending:
+            print(line(c) + ("   [published, needs recheck]" if st == "recheck" else ""))
             for r in review_reasons(c):
                 print(f"    ⚠ {r}")
         return 0

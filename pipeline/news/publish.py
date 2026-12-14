@@ -18,6 +18,7 @@ import news_queue
 NEWS = news_queue.ROOT / "data" / "news"
 CRASHES = NEWS / "crashes.json"
 REVIEW = NEWS / "review.json"
+PUBLISHED_KEYS = NEWS / "published_keys.json"  # every report (member key) that has ever been published
 OUT = news_queue.ROOT / "data" / "processed"
 MIN_CONFIDENCE = 0.75
 COLUMNS = ["crash_id", "crash_date", "region", "district", "place", "lat", "lon", "location_level", "vehicles",
@@ -76,21 +77,35 @@ def decision_for(c: dict, review: dict) -> tuple[str, dict] | tuple[None, None]:
     return None, None
 
 
-def status(c: dict, review: dict) -> tuple[str, dict]:
-    """Return (review_status, crash with edits applied)."""
+def load_published_keys() -> set[str]:
+    return set(json.loads(PUBLISHED_KEYS.read_text())) if PUBLISHED_KEYS.exists() else set()
+
+
+def status(c: dict, review: dict, published_keys: set[str] | None = None) -> tuple[str, dict]:
+    """Return (review_status, crash with edits applied).
+
+    "recheck": the crash was published before, and new reports raised a question about it. It stays
+    published (it doesn't vanish from the site while it waits) and appears in the review queue."""
     _, r = decision_for(c, review)
-    if r:
+    if r:  # your decision stands; later follow-up reports don't reopen it
         return r["decision"], apply_edits(c, r.get("edits", {}))
-    return ("approved_auto" if not review_reasons(c) else "pending"), c
+    if not review_reasons(c):
+        return "approved_auto", c
+    if published_keys is None:
+        published_keys = load_published_keys()
+    if published_keys & set(c.get("member_keys", [])):
+        return "recheck", c
+    return "pending", c
 
 
 def main() -> int:
     crashes, review = load_crashes(), load_review()
+    published_keys = load_published_keys()
     published, counts = [], {}
     for c in crashes:
-        st, c = status(c, review)
+        st, c = status(c, review, published_keys)
         counts[st] = counts.get(st, 0) + 1
-        if st in ("approved", "approved_auto"):
+        if st in ("approved", "approved_auto", "recheck"):
             published.append({
                 "crash_id": c["crash_id"], "crash_date": c["crash_date"], "region": c["region"],
                 "district": c["district"], "place": c["place"], "lat": c["lat"], "lon": c["lon"],
@@ -99,9 +114,12 @@ def main() -> int:
                 "cause_detail": c["cause_text"], "n_sources": c["n_sources"],
                 "sources": [{"url": s["url"], "outlet": s["outlet"], "title": s["title"],
                              "published_at": s["published_at"]} for s in c["sources"]],
-                "confidence": c["confidence"], "review_status": "approved" if st == "approved" else "auto-approved",
+                "confidence": c["confidence"],
+                "review_status": {"approved": "approved", "approved_auto": "auto-approved", "recheck": "approved, new reports being checked"}[st],
             })
+            published_keys |= set(c.get("member_keys", []))
     published.sort(key=lambda c: c["crash_date"] or "", reverse=True)
+    PUBLISHED_KEYS.write_text(json.dumps(sorted(published_keys)))
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "news_crashes.json").write_text(json.dumps(published, ensure_ascii=False, indent=1))
     with (OUT / "news_crashes.csv").open("w", newline="") as f:
@@ -113,8 +131,10 @@ def main() -> int:
                         "source_urls": " ".join(s["url"] for s in c["sources"])})
     print(f"{len(crashes)} crashes: " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items())))
     print(f"Published {len(published)} -> data/processed/news_crashes.csv and .json")
-    if counts.get("pending"):
-        print(f"{counts['pending']} waiting for review: uv run python pipeline/news/review.py list")
+    waiting = counts.get("pending", 0) + counts.get("recheck", 0)
+    if waiting:
+        print(f"{waiting} waiting for review ({counts.get('recheck', 0)} already published, need a recheck): "
+              "uv run python pipeline/news/review.py list")
     return 0
 
 
