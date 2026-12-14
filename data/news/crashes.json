@@ -1,5 +1,43 @@
 [
  {
+  "crash_id": "033a939f7082",
+  "crash_date": "2026-12-14",
+  "region": "Morogoro",
+  "district": "Morogoro",
+  "district_pcode": "TZ0502",
+  "lat": -7.0515,
+  "lon": 38.0788,
+  "location_level": "district",
+  "place": "Kitungwa Bridge, Kingolwira ward, Morogoro",
+  "vehicles": [
+   "car",
+   "lorry",
+   "lorry"
+  ],
+  "deaths": null,
+  "injuries": 3,
+  "victim_types": [
+   "driver",
+   "other"
+  ],
+  "cause": "careless_overtaking",
+  "cause_text": "Small car driver overtook other vehicles without taking precautions",
+  "confidence": 0.85,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/askari-polisi-asababisha-ajali-ya-magari-matatu-morogoro-11249710",
+    "outlet": "Mwananchi",
+    "title": "Askari polisi asababisha ajali ya magari matatu Morogoro",
+    "published_at": "2026-12-14T13:06:00+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "841e99019462b9b0#0"
+  ]
+ },
+ {
   "crash_id": "b9ff80695661",
   "crash_date": "2026-12-09",
   "region": "Iringa",
