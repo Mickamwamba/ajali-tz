@@ -31,6 +31,14 @@
   ],
   "note": "overnight 8-9 Oct, 5 consistent sources"
  },
+ "30066dc53ce9": {
+  "at": "2026-12-14T18:39:39+00:00",
+  "decision": "rejected",
+  "member_keys": [
+   "46cc6715e7a407a7#2"
+  ],
+  "note": "historical crash from 2011, outside the log period"
+ },
  "4b5fdaff40ca": {
   "at": "2026-11-21T18:05:10+00:00",
   "decision": "approved",
@@ -47,6 +55,15 @@
    "907653071f20987e#0"
   ],
   "note": "family statement, Manyoni, 1 dead"
+ },
+ "5cedee767a8e": {
+  "at": "2026-12-14T18:39:39+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "4ee04637331fd893#1",
+   "d0721c306e75bf7a#0"
+  ],
+  "note": "first report 3, later report 4"
  },
  "5fde7b0f4345": {
   "at": "2026-12-06T17:52:51+00:00",
@@ -130,6 +147,38 @@
    "87cdf76ea088b2d4#4"
   ]
  },
+ "8d248c46337c": {
+  "at": "2026-12-14T18:39:38+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "1afe8c1be8131d27#0",
+   "3006b90c0b65101b#0",
+   "46cc6715e7a407a7#0",
+   "49e33e7e5270d5c4#0",
+   "4ee04637331fd893#0",
+   "64e8a9d8dc48bb67#0",
+   "6785f13d4f4435fd#0",
+   "6fdad856a42d8ff4#0",
+   "75a8993aa2180b0a#0",
+   "7eb985be81dab231#0",
+   "7fcd83c4a2229720#0",
+   "93837dff2f24c48f#0",
+   "aeed50a6b4799208#0",
+   "cd92f95526cb3c52#0",
+   "d560b316a077ee04#0",
+   "d962ce43ee35f485#0",
+   "f98eb4a45cb50c58#0"
+  ],
+  "note": "toll rose from 8 to 9 when an injured member died in hospital"
+ },
+ "af260ccd98d0": {
+  "at": "2026-12-14T18:39:38+00:00",
+  "decision": "rejected",
+  "member_keys": [
+   "9bb55d51cbf14ea6#0"
+  ],
+  "note": "duplicate of the Agape crash 8d248c46337c, lorry driver account"
+ },
  "aff2a8ab0b8c": {
   "at": "2026-11-26T17:24:23+00:00",
   "decision": "approved",
@@ -138,6 +187,14 @@
    "940c4c899e72c411#0"
   ],
   "note": "9 deaths per police statement, Chanzo roundup says 8"
+ },
+ "b3aa3e5ecef7": {
+  "at": "2026-12-14T18:39:39+00:00",
+  "decision": "approved",
+  "member_keys": [
+   "4ee04637331fd893#3"
+  ],
+  "note": "specific details from Mwananchi roundup"
  },
  "b4a399e7dfcf": {
   "at": "2026-11-21T18:05:10+00:00",
@@ -168,6 +225,14 @@
    "f3b5308fe5ab3b25#0",
    "f8b9b7e344d9513a#1"
   ]
+ },
+ "dca8b1fd0cdd": {
+  "at": "2026-12-14T18:39:38+00:00",
+  "decision": "rejected",
+  "member_keys": [
+   "4e4f2093aecaac21#0"
+  ],
+  "note": "duplicate of the Agape crash 8d248c46337c, follow-up without location"
  },
  "eaf7b41b894d": {
   "at": "2026-12-06T17:52:52+00:00",

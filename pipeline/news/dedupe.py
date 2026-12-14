@@ -6,6 +6,7 @@ Two crash records are the same crash when all of these hold:
   - if both name a district, it is the same district, unless they also state the same death toll
     (outlets sometimes name different districts for a crash near a border)
   - they do not come from the same article (an article listing two crashes means two crashes)
+Crashes dated more than a year before the article that mentions them are left out as historical.
 
 The merged crash keeps the highest stated death and injury counts (tolls rise as reports update), the
 most common exact date, the most specific location, and a link to every source article.
@@ -29,12 +30,27 @@ FAMILY = {"bus": "bus", "minibus": "bus", "lorry": "lorry", "fuel_tanker": "lorr
           "cart": "cart", "train": "train", "other": "other"}
 
 
+MAX_AGE_DAYS = 365  # crashes dated more than this before the article are historical mentions, left out
+
+
+def is_historical(crash: dict, published_at: str | None) -> bool:
+    """Features and roundups sometimes recall old crashes (e.g. a 2011 crash in a 2026 article)."""
+    try:
+        crashed = date.fromisoformat(crash["crash_date"])
+        published = date.fromisoformat((published_at or "")[:10])
+    except (TypeError, ValueError):
+        return False
+    return (published - crashed).days > MAX_AGE_DAYS
+
+
 def records() -> list[dict]:
     out = []
     for row in news_queue.load():
         if row["status"] != "extracted":
             continue
         for i, c in enumerate(row["extraction"]["crashes"]):
+            if is_historical(c, row["published_at"]):
+                continue
             out.append({**c, "_article": row["id"], "_key": f"{row['id']}#{i}",
                         "_source": {"url": row["url"], "outlet": row["outlet"], "title": row["title"],
                                     "published_at": row["published_at"]}})
