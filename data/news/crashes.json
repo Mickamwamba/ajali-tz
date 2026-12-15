@@ -1,5 +1,41 @@
 [
  {
+  "crash_id": "09e8f89124c9",
+  "crash_date": "2026-12-14",
+  "region": null,
+  "district": null,
+  "district_pcode": null,
+  "lat": null,
+  "lon": null,
+  "location_level": "none",
+  "place": "Maseyu, Morogoro–Dar es Salaam highway",
+  "vehicles": [
+   "bus",
+   "bus"
+  ],
+  "deaths": null,
+  "injuries": null,
+  "victim_types": [
+   "passenger"
+  ],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.8,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/15/mabasi-mawili-yagongana-maseyu-abiria-zaidi-ya-100-wanusurika-kifo/",
+    "outlet": "Global Publishers",
+    "title": "Mabasi Mawili Yagongana Maseyu, Abiria Zaidi ya 100 Wanusurika Kifo",
+    "published_at": "2026-12-15T03:32:33+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "2535991c70e305ef#0"
+  ]
+ },
+ {
   "crash_id": "033a939f7082",
   "crash_date": "2026-12-14",
   "region": "Morogoro",
