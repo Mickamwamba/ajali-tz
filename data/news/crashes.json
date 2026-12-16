@@ -214,7 +214,7 @@
   "cause": "fatigue",
   "cause_text": "Driver fatigue; Alphard driver attempted to overtake a vehicle before colliding with a lorry",
   "confidence": 0.9,
-  "n_sources": 17,
+  "n_sources": 18,
   "sources": [
    {
     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ajali-nyingine-yaua-watu-wanane-kilimanjaro-11241312",
@@ -317,6 +317,12 @@
     "outlet": "Daily News",
     "title": "Preventing festive season road crashes: Who told Mama we would be home for lunch?",
     "published_at": "2026-12-11T06:29:09+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/16/polisi-wakagua-eneo-la-ajali-ya-kihistoria-iliyoua-waimbaji-9-wa-agape-gospel-band/",
+    "outlet": "Global Publishers",
+    "title": "Polisi Wakagua Eneo la Ajali ya Kihistoria Iliyoua Waimbaji 9 wa Agape Gospel Band",
+    "published_at": "2026-12-16T03:21:21+00:00"
    }
   ],
   "flags": [
@@ -330,6 +336,7 @@
    "49e33e7e5270d5c4#0",
    "4ee04637331fd893#0",
    "64e8a9d8dc48bb67#0",
+   "66ed6639d9793831#0",
    "6785f13d4f4435fd#0",
    "6fdad856a42d8ff4#0",
    "75a8993aa2180b0a#0",
