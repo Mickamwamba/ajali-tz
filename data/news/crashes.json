@@ -3,17 +3,17 @@
   "crash_id": "190f7164c453",
   "crash_date": "2026-12-17",
   "region": "Dar es Salaam",
-  "district": null,
-  "district_pcode": null,
-  "lat": -6.8717,
-  "lon": 39.1908,
-  "location_level": "region",
+  "district": "Kinondoni",
+  "district_pcode": "TZ0701",
+  "lat": -6.7191,
+  "lon": 39.1466,
+  "location_level": "district",
   "place": "Kimara Temboni, Dar es Salaam",
   "vehicles": [
    "lorry",
    "minibus"
   ],
-  "deaths": null,
+  "deaths": 1,
   "injuries": null,
   "victim_types": [
    "passenger"
@@ -21,7 +21,7 @@
   "cause": "not_reported",
   "cause_text": null,
   "confidence": 0.8,
-  "n_sources": 2,
+  "n_sources": 3,
   "sources": [
    {
     "url": "https://globalpublishers.co.tz/2026/12/17/lori-na-coaster-zagongana-kimara-temboni-watu-waajeruhiwa/",
@@ -34,13 +34,21 @@
     "outlet": "Mwananchi",
     "title": "Lori lagonga daladala abiria wajeruhiwa, wanasa",
     "published_at": "2026-12-17T13:45:00+00:00"
+   },
+   {
+    "url": "https://www.thecitizen.co.tz/tanzania/news/national/eight-die-in-dar-floods-one-in-kimara-crash-11254134",
+    "outlet": "The Citizen",
+    "title": "Eight die in Dar floods, one in Kimara crash",
+    "published_at": "2026-12-18T10:43:41+00:00"
    }
   ],
   "flags": [
+   "sources give different dates",
    "'Morogoro' is a district in Morogoro, but the crash was placed in Dar es Salaam; ambiguous: OpenStreetMap has 'Morogoro' in Ilala and Kinondoni"
   ],
   "member_keys": [
    "2118a3b96a54304e#0",
+   "45f2a6211c6b5060#0",
    "bd15def1c26a89fb#0"
   ]
  },
