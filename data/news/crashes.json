@@ -1,5 +1,38 @@
 [
  {
+  "crash_id": "3a8507ed1609",
+  "crash_date": "2026-12-18",
+  "region": "Manyara",
+  "district": "Babati",
+  "district_pcode": "TZ2101",
+  "lat": -4.0232,
+  "lon": 35.9106,
+  "location_level": "district",
+  "place": "Ngole-Mbugwe, Babati",
+  "vehicles": [
+   "car"
+  ],
+  "deaths": 1,
+  "injuries": null,
+  "victim_types": [],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.8,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/padri-afariki-ajalini-miezi-minne-baada-ya-upadirisho-11255736",
+    "outlet": "Mwananchi",
+    "title": "Padri afariki ajalini, miezi minne baada ya upadirisho",
+    "published_at": "2026-12-20T10:09:54+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "cc6e73349af15753#0"
+  ]
+ },
+ {
   "crash_id": "190f7164c453",
   "crash_date": "2026-12-17",
   "region": "Dar es Salaam",
