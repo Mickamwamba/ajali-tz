@@ -1,5 +1,42 @@
 [
  {
+  "crash_id": "f75530266ebc",
+  "crash_date": "2026-12-20",
+  "region": "Tabora",
+  "district": "Igunga",
+  "district_pcode": "TZ1402",
+  "lat": -4.3794,
+  "lon": 33.7143,
+  "location_level": "district",
+  "place": "Ziba area, Tabora Region",
+  "vehicles": [
+   "car",
+   "motorcycle"
+  ],
+  "deaths": 3,
+  "injuries": null,
+  "victim_types": [
+   "motorcyclist",
+   "other"
+  ],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.8,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://dailynews.co.tz/dr-homera-sends-condolences-following-deaths-of-tanesco-workers-who-died-in-road-accident-tabora/",
+    "outlet": "Daily News",
+    "title": "Dr Homera sends condolences following deaths of TANESCO workers who died in road accident Tabora",
+    "published_at": "2026-12-21T14:41:05+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "00454767f4e89d1b#0"
+  ]
+ },
+ {
   "crash_id": "3a8507ed1609",
   "crash_date": "2026-12-18",
   "region": "Manyara",
