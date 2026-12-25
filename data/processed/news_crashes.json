@@ -1,5 +1,38 @@
 [
  {
+  "crash_id": "d471b64fa931",
+  "crash_date": "2026-12-24",
+  "region": "Singida",
+  "district": "Singida",
+  "place": "Mnung'una, Singida–Nzega highway, Msisi ward",
+  "lat": -4.7233,
+  "lon": 34.9736,
+  "location_level": "district",
+  "vehicles": [
+   "car",
+   "bus"
+  ],
+  "deaths": 5,
+  "injuries": null,
+  "victim_types": [
+   "driver",
+   "passenger"
+  ],
+  "reported_cause": "other",
+  "cause_detail": "Suzuki driver lost control, crossed to the wrong side of the road",
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/watano-wafariki-dunia-ajali-ya-magari-kugongana-singida-11260988",
+    "outlet": "Mwananchi",
+    "title": "Watano wafariki dunia ajali ya magari kugongana Singida",
+    "published_at": "2026-12-25T11:45:00+00:00"
+   }
+  ],
+  "confidence": 0.9,
+  "review_status": "auto-approved"
+ },
+ {
   "crash_id": "f75530266ebc",
   "crash_date": "2026-12-20",
   "region": "Tabora",
