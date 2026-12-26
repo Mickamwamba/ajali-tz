@@ -19,14 +19,20 @@
    "passenger"
   ],
   "reported_cause": "other",
-  "cause_detail": "Suzuki driver lost control, crossed to the wrong side of the road",
-  "n_sources": 1,
+  "cause_detail": "Suzuki Jimny driver failed to control the vehicle",
+  "n_sources": 2,
   "sources": [
    {
     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/watano-wafariki-dunia-ajali-ya-magari-kugongana-singida-11260988",
     "outlet": "Mwananchi",
     "title": "Watano wafariki dunia ajali ya magari kugongana Singida",
     "published_at": "2026-12-25T11:45:00+00:00"
+   },
+   {
+    "url": "https://dailynews.co.tz/five-people-die-in-road-accident-in-singida-region/",
+    "outlet": "Daily News",
+    "title": "Five people die in road accident in Singida region",
+    "published_at": "2026-12-25T14:19:20+00:00"
    }
   ],
   "confidence": 0.9,
