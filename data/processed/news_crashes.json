@@ -1,5 +1,36 @@
 [
  {
+  "crash_id": "9d9b1d2392ce",
+  "crash_date": "2026-12-28",
+  "region": "Lindi",
+  "district": "Kilwa",
+  "place": "Mbwemkuru village, Kilwa district, bus hit bridge edge and overturned",
+  "lat": -9.0888,
+  "lon": 38.9482,
+  "location_level": "district",
+  "vehicles": [
+   "bus"
+  ],
+  "deaths": null,
+  "injuries": 2,
+  "victim_types": [
+   "passenger"
+  ],
+  "reported_cause": "other",
+  "cause_detail": "Driver negligence; driver failed to control the bus",
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/28/abiria-50-wa-liputa-luxury-wanusurika-kifo-basi-laanguka-lindi-picha/",
+    "outlet": "Global Publishers",
+    "title": "Abiria 50 wa Liputa Luxury Wanusurika Kifo, Basi Laanguka Lindi – Picha",
+    "published_at": "2026-12-28T15:38:54+00:00"
+   }
+  ],
+  "confidence": 0.85,
+  "review_status": "auto-approved"
+ },
+ {
   "crash_id": "d471b64fa931",
   "crash_date": "2026-12-24",
   "region": "Singida",
