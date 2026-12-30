@@ -1,5 +1,134 @@
 [
  {
+  "crash_id": "b29e469e0a45",
+  "crash_date": "2026-12-30",
+  "region": null,
+  "district": null,
+  "district_pcode": null,
+  "lat": null,
+  "lon": null,
+  "location_level": "none",
+  "place": null,
+  "vehicles": [],
+  "deaths": 2,
+  "injuries": null,
+  "victim_types": [],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.5,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://www.thecitizen.co.tz/tanzania/news/court-news/arusha-safari-firm-ordered-to-pay-spanish-tourist-sh524-million-over-crash-that-killed-wife-and-daughter-11264656",
+    "outlet": "The Citizen",
+    "title": "Arusha safari firm ordered to pay Spanish tourist Sh524 million over crash that killed wife and daughter",
+    "published_at": "2026-12-30T10:52:58+00:00"
+   }
+  ],
+  "flags": [
+   "no exact date"
+  ],
+  "member_keys": [
+   "07447e059558499e#0"
+  ]
+ },
+ {
+  "crash_id": "de89ea571c9f",
+  "crash_date": "2026-12-30",
+  "region": null,
+  "district": null,
+  "district_pcode": null,
+  "lat": null,
+  "lon": null,
+  "location_level": "none",
+  "place": null,
+  "vehicles": [
+   "other",
+   "motorcycle"
+  ],
+  "deaths": 3,
+  "injuries": null,
+  "victim_types": [],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.5,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://www.thecitizen.co.tz/tanzania/news/national/three-die-officer-injured-in-tpdf-vehicle-motorcycle-crash-11264702",
+    "outlet": "The Citizen",
+    "title": "Three die, officer injured in TPDF vehicle-motorcycle crash",
+    "published_at": "2026-12-30T12:16:12+00:00"
+   }
+  ],
+  "flags": [
+   "no exact date"
+  ],
+  "member_keys": [
+   "30d0152c098b2756#0"
+  ]
+ },
+ {
+  "crash_id": "e61cf6c74eaf",
+  "crash_date": "2026-12-29",
+  "region": "Tanga",
+  "district": "Korogwe",
+  "district_pcode": "TZ0402",
+  "lat": -4.9311,
+  "lon": 38.1516,
+  "location_level": "district",
+  "place": "Kwakombo, Kata ya Kwamsisi",
+  "vehicles": [
+   "car",
+   "motorcycle"
+  ],
+  "deaths": 3,
+  "injuries": 1,
+  "victim_types": [
+   "driver",
+   "motorcyclist",
+   "other",
+   "passenger"
+  ],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.9,
+  "n_sources": 4,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/30/watu-watatu-wafariki-dunia-ajali-ya-land-cruiser-korogwe-tanga/",
+    "outlet": "Global Publishers",
+    "title": "Watu Watatu Wafariki Dunia Ajali ya Land Cruiser Korogwe, Tanga",
+    "published_at": "2026-12-30T07:09:44+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/watatu-wafariki-ajali-ya-gari-la-jwtz-bodaboda--11264562",
+    "outlet": "Mwananchi",
+    "title": "Watatu wafariki ajali ya gari la JWTZ, bodaboda",
+    "published_at": "2026-12-30T09:25:00+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/haya-hapa-majina-waliofariki-ajali-ya-gari-la-jwtz-korogwe--11264626",
+    "outlet": "Mwananchi",
+    "title": "Haya hapa majina waliofariki ajali ya gari la JWTZ Korogwe",
+    "published_at": "2026-12-30T10:15:00+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/30/gari-la-jwtz-lagongana-na-pikipiki-brigedia-ajeruhiwa-watu-watatu-wapoteza-maisha-video/",
+    "outlet": "Global Publishers",
+    "title": "Gari la JWTZ Kugongana na Pikipiki, Brigedia Ajeruhiwa, Watatu Wafariki, Polisi Wafunguka -Video",
+    "published_at": "2026-12-30T11:08:03+00:00"
+   }
+  ],
+  "flags": [],
+  "member_keys": [
+   "03bb9f6c6b248856#0",
+   "0c25555482ae20f3#0",
+   "5599c7010d7b02e1#0",
+   "d12728510a06eb9c#0"
+  ]
+ },
+ {
   "crash_id": "9d9b1d2392ce",
   "crash_date": "2026-12-28",
   "region": "Lindi",

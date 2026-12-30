@@ -1,5 +1,58 @@
 [
  {
+  "crash_id": "e61cf6c74eaf",
+  "crash_date": "2026-12-29",
+  "region": "Tanga",
+  "district": "Korogwe",
+  "place": "Kwakombo, Kata ya Kwamsisi",
+  "lat": -4.9311,
+  "lon": 38.1516,
+  "location_level": "district",
+  "vehicles": [
+   "car",
+   "motorcycle"
+  ],
+  "deaths": 3,
+  "injuries": 1,
+  "victim_types": [
+   "driver",
+   "motorcyclist",
+   "other",
+   "passenger"
+  ],
+  "reported_cause": "not_reported",
+  "cause_detail": null,
+  "n_sources": 4,
+  "sources": [
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/30/watu-watatu-wafariki-dunia-ajali-ya-land-cruiser-korogwe-tanga/",
+    "outlet": "Global Publishers",
+    "title": "Watu Watatu Wafariki Dunia Ajali ya Land Cruiser Korogwe, Tanga",
+    "published_at": "2026-12-30T07:09:44+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/watatu-wafariki-ajali-ya-gari-la-jwtz-bodaboda--11264562",
+    "outlet": "Mwananchi",
+    "title": "Watatu wafariki ajali ya gari la JWTZ, bodaboda",
+    "published_at": "2026-12-30T09:25:00+00:00"
+   },
+   {
+    "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/haya-hapa-majina-waliofariki-ajali-ya-gari-la-jwtz-korogwe--11264626",
+    "outlet": "Mwananchi",
+    "title": "Haya hapa majina waliofariki ajali ya gari la JWTZ Korogwe",
+    "published_at": "2026-12-30T10:15:00+00:00"
+   },
+   {
+    "url": "https://globalpublishers.co.tz/2026/12/30/gari-la-jwtz-lagongana-na-pikipiki-brigedia-ajeruhiwa-watu-watatu-wapoteza-maisha-video/",
+    "outlet": "Global Publishers",
+    "title": "Gari la JWTZ Kugongana na Pikipiki, Brigedia Ajeruhiwa, Watatu Wafariki, Polisi Wafunguka -Video",
+    "published_at": "2026-12-30T11:08:03+00:00"
+   }
+  ],
+  "confidence": 0.9,
+  "review_status": "auto-approved"
+ },
+ {
   "crash_id": "9d9b1d2392ce",
   "crash_date": "2026-12-28",
   "region": "Lindi",
