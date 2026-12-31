@@ -22,7 +22,7 @@
   ],
   "reported_cause": "not_reported",
   "cause_detail": null,
-  "n_sources": 4,
+  "n_sources": 6,
   "sources": [
    {
     "url": "https://globalpublishers.co.tz/2026/12/30/watu-watatu-wafariki-dunia-ajali-ya-land-cruiser-korogwe-tanga/",
@@ -47,10 +47,22 @@
     "outlet": "Global Publishers",
     "title": "Gari la JWTZ Kugongana na Pikipiki, Brigedia Ajeruhiwa, Watatu Wafariki, Polisi Wafunguka -Video",
     "published_at": "2026-12-30T11:08:03+00:00"
+   },
+   {
+    "url": "https://dailynews.co.tz/tpdf-soldier-among-three-killed-in-road-accident/",
+    "outlet": "Daily News",
+    "title": "TPDF soldier among three killed in road accident",
+    "published_at": "2026-12-31T08:18:12+00:00"
+   },
+   {
+    "url": "https://www.thecitizen.co.tz/tanzania/news/national/tanga-road-crash-claims-the-life-of-brigadier-general-makabali-after-37-years-in-uniform-11265440",
+    "outlet": "The Citizen",
+    "title": "Tanga road crash claims the life of Brigadier General Makabali after 37 years in uniform",
+    "published_at": "2026-12-31T09:29:00+00:00"
    }
   ],
   "confidence": 0.9,
-  "review_status": "auto-approved"
+  "review_status": "approved, new reports being checked"
  },
  {
   "crash_id": "9d9b1d2392ce",
@@ -104,7 +116,7 @@
   ],
   "reported_cause": "other",
   "cause_detail": "Suzuki Jimny driver failed to control the vehicle",
-  "n_sources": 2,
+  "n_sources": 3,
   "sources": [
    {
     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/watano-wafariki-dunia-ajali-ya-magari-kugongana-singida-11260988",
@@ -117,10 +129,16 @@
     "outlet": "Daily News",
     "title": "Five people die in road accident in Singida region",
     "published_at": "2026-12-25T14:19:20+00:00"
+   },
+   {
+    "url": "https://dailynews.co.tz/tpdf-soldier-among-three-killed-in-road-accident/",
+    "outlet": "Daily News",
+    "title": "TPDF soldier among three killed in road accident",
+    "published_at": "2026-12-31T08:18:12+00:00"
    }
   ],
   "confidence": 0.9,
-  "review_status": "auto-approved"
+  "review_status": "approved, new reports being checked"
  },
  {
   "crash_id": "f75530266ebc",

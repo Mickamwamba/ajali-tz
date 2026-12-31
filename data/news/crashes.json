@@ -1,5 +1,43 @@
 [
  {
+  "crash_id": "cbaa5040cfcb",
+  "crash_date": "2026-12-31",
+  "region": "Kilimanjaro",
+  "district": "Mwanga",
+  "district_pcode": "TZ0302",
+  "lat": -3.6834,
+  "lon": 37.6048,
+  "location_level": "district",
+  "place": "Kisangara, Same–Mwanga Highway",
+  "vehicles": [
+   "pickup_or_van",
+   "lorry"
+  ],
+  "deaths": 9,
+  "injuries": null,
+  "victim_types": [
+   "passenger"
+  ],
+  "cause": "not_reported",
+  "cause_text": null,
+  "confidence": 0.8,
+  "n_sources": 1,
+  "sources": [
+   {
+    "url": "https://dailynews.co.tz/tpdf-soldier-among-three-killed-in-road-accident/",
+    "outlet": "Daily News",
+    "title": "TPDF soldier among three killed in road accident",
+    "published_at": "2026-12-31T08:18:12+00:00"
+   }
+  ],
+  "flags": [
+   "no exact date"
+  ],
+  "member_keys": [
+   "e54649027134d9ce#2"
+  ]
+ },
+ {
   "crash_id": "b29e469e0a45",
   "crash_date": "2026-12-30",
   "region": null,
@@ -93,7 +131,7 @@
   "cause": "not_reported",
   "cause_text": null,
   "confidence": 0.9,
-  "n_sources": 4,
+  "n_sources": 6,
   "sources": [
    {
     "url": "https://globalpublishers.co.tz/2026/12/30/watu-watatu-wafariki-dunia-ajali-ya-land-cruiser-korogwe-tanga/",
@@ -118,14 +156,31 @@
     "outlet": "Global Publishers",
     "title": "Gari la JWTZ Kugongana na Pikipiki, Brigedia Ajeruhiwa, Watatu Wafariki, Polisi Wafunguka -Video",
     "published_at": "2026-12-30T11:08:03+00:00"
+   },
+   {
+    "url": "https://dailynews.co.tz/tpdf-soldier-among-three-killed-in-road-accident/",
+    "outlet": "Daily News",
+    "title": "TPDF soldier among three killed in road accident",
+    "published_at": "2026-12-31T08:18:12+00:00"
+   },
+   {
+    "url": "https://www.thecitizen.co.tz/tanzania/news/national/tanga-road-crash-claims-the-life-of-brigadier-general-makabali-after-37-years-in-uniform-11265440",
+    "outlet": "The Citizen",
+    "title": "Tanga road crash claims the life of Brigadier General Makabali after 37 years in uniform",
+    "published_at": "2026-12-31T09:29:00+00:00"
    }
   ],
-  "flags": [],
+  "flags": [
+   "sources give different death tolls: [1, 3]",
+   "sources give different dates"
+  ],
   "member_keys": [
    "03bb9f6c6b248856#0",
    "0c25555482ae20f3#0",
+   "2354856a1c9622bb#0",
    "5599c7010d7b02e1#0",
-   "d12728510a06eb9c#0"
+   "d12728510a06eb9c#0",
+   "e54649027134d9ce#0"
   ]
  },
  {
@@ -186,7 +241,7 @@
   "cause": "other",
   "cause_text": "Suzuki Jimny driver failed to control the vehicle",
   "confidence": 0.9,
-  "n_sources": 2,
+  "n_sources": 3,
   "sources": [
    {
     "url": "https://www.mwananchi.co.tz/mw/habari/kitaifa/watano-wafariki-dunia-ajali-ya-magari-kugongana-singida-11260988",
@@ -199,11 +254,20 @@
     "outlet": "Daily News",
     "title": "Five people die in road accident in Singida region",
     "published_at": "2026-12-25T14:19:20+00:00"
+   },
+   {
+    "url": "https://dailynews.co.tz/tpdf-soldier-among-three-killed-in-road-accident/",
+    "outlet": "Daily News",
+    "title": "TPDF soldier among three killed in road accident",
+    "published_at": "2026-12-31T08:18:12+00:00"
    }
   ],
-  "flags": [],
+  "flags": [
+   "ambiguous: OpenStreetMap has 'Mnung'una' in Mkalama and Singida and Singida Urban"
+  ],
   "member_keys": [
    "59618c4f46299be9#0",
+   "e54649027134d9ce#1",
    "ed77dea35818bd64#0"
   ]
  },
