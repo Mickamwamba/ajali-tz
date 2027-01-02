@@ -71,8 +71,9 @@ ANY = re.compile(r"\b(" + "|".join(re.escape(k) for words in KEYWORDS.values() f
 
 
 def fetch(url: str, params: dict | None = None) -> requests.Response:
-    """GET with retries: news sites have brief outages (seen: HTTP 500s, DNS failures)."""
-    waits = [5, 15, 0]
+    """GET with retries: news sites have brief outages (seen: HTTP 500s, DNS failures; Daily News's
+    server answered about half of all requests with HTTP 500 in December 2026)."""
+    waits = [5, 15, 30, 60, 0]
     for attempt, wait in enumerate(waits, 1):
         try:
             r = requests.get(url, params=params, headers=UA, timeout=TIMEOUT)
@@ -135,23 +136,37 @@ def from_sitemap(src: dict) -> list[dict]:
 
 
 def from_wordpress(src: dict, since: datetime) -> list[dict]:
-    out = []
+    """Search each term. A term that keeps failing is skipped, so one flaky search doesn't lose the
+    others' results; the source only fails if every term fails."""
+    out, failed = [], []
     for term in src["terms"]:
-        page, pages = 1, 1
-        while page <= pages:
-            r = fetch(f"{src['url']}/wp-json/wp/v2/posts", params={
-                "search": term, "after": since.strftime("%Y-%m-%dT%H:%M:%S"), "per_page": 100, "page": page,
-                "orderby": "date", "order": "desc", "_fields": "date_gmt,link,title,excerpt"})
-            if r.status_code == 400 and page > 1:  # past the last page
-                break
-            r.raise_for_status()
-            pages = int(r.headers.get("X-WP-TotalPages", 1))
-            for p in r.json():
-                out.append({"url": p["link"], "title": clean(p["title"]["rendered"], 300),
-                            "excerpt": clean(p["excerpt"]["rendered"]),
-                            "published_at": p["date_gmt"] + "+00:00" if p.get("date_gmt") else None})
-            page += 1
-            time.sleep(PAUSE)
+        try:
+            out += _wordpress_term(src, term, since)
+        except (requests.RequestException, ValueError) as e:
+            failed.append(f"{term}: {type(e).__name__}")
+    if failed and len(failed) == len(src["terms"]):
+        raise requests.RequestException(f"every search failed ({'; '.join(failed)})")
+    if failed:
+        print(f"{src['outlet']:12} partial: {'; '.join(failed)}")
+    return out
+
+
+def _wordpress_term(src: dict, term: str, since: datetime) -> list[dict]:
+    out, page, pages = [], 1, 1
+    while page <= pages:
+        r = fetch(f"{src['url']}/wp-json/wp/v2/posts", params={
+            "search": term, "after": since.strftime("%Y-%m-%dT%H:%M:%S"), "per_page": 100, "page": page,
+            "orderby": "date", "order": "desc", "_fields": "date_gmt,link,title,excerpt"})
+        if r.status_code == 400 and page > 1:  # past the last page
+            break
+        r.raise_for_status()
+        pages = int(r.headers.get("X-WP-TotalPages", 1))
+        for p in r.json():
+            out.append({"url": p["link"], "title": clean(p["title"]["rendered"], 300),
+                        "excerpt": clean(p["excerpt"]["rendered"]),
+                        "published_at": p["date_gmt"] + "+00:00" if p.get("date_gmt") else None})
+        page += 1
+        time.sleep(PAUSE)
     return out
 
 
